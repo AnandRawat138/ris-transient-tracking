@@ -1,0 +1,9 @@
+{
+  "device": "cpu",
+  "torch": "2.13.0+cpu",
+  "cuda_available": false,
+  "cpu_logical": 16,
+  "cpu_physical": 8,
+  "ram_GB": 16.53946368,
+  "quick_mode": false
+}

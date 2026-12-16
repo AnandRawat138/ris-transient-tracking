@@ -1,0 +1,14 @@
+# Solver configuration. Paths are machine specific: edit for your workstation.
+openems:
+  # Folder that contains openEMS.exe and CSXCAD.dll. It MUST be the same build the
+  # installed Python bindings (pip packages CSXCAD / openEMS) were compiled against,
+  # otherwise import fails with "DLL load failed ... procedure could not be found".
+  install_path: 'C:/path/to/openEMS'
+  num_threads: 0          # 0 = all logical cores
+hfss:
+  # Only used on the simulation workstation. Generated scripts are NOT tested on this
+  # development workstation (no HFSS licence here).
+  aedt_version: "2024.2"
+  non_graphical: true
+cst:
+  version: "2025"

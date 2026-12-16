@@ -1,0 +1,36 @@
+{
+  "provenance": {
+    "solver": "openEMS (FDTD)",
+    "solver_version": "openEMS 0.37.0, CSXCAD 0.7.0",
+    "python": "3.14.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "timestamp_utc": "2026-12-14T08:16:09Z",
+    "method": "PEC/PMC unit cell, normal incidence, soft plane-wave source, reference-run de-embedding"
+  },
+  "cases": {
+    "pec_plate": {
+      "wall_time_s": 4.241945700021461,
+      "max_abs_err_gamma": 0.012192863753396871,
+      "rms_abs_err_gamma": 0.004503714048885467,
+      "max_abs_err_T": 0.0,
+      "max_phase_err_gamma_deg": 0.6902147678753145,
+      "max_passivity_excess": 0.007707667635415971
+    },
+    "grounded_slab": {
+      "wall_time_s": 4.3720133998431265,
+      "max_abs_err_gamma": 0.013785033860808938,
+      "rms_abs_err_gamma": 0.004827381908671144,
+      "max_abs_err_T": 0.0,
+      "max_phase_err_gamma_deg": 0.7484582408805086,
+      "max_passivity_excess": 0.011110635214685027
+    },
+    "free_slab": {
+      "wall_time_s": 4.401745100039989,
+      "max_abs_err_gamma": 0.005966463555264061,
+      "rms_abs_err_gamma": 0.0023898885738801337,
+      "max_abs_err_T": 0.0017709453748913752,
+      "max_phase_err_gamma_deg": 0.8890987924101837,
+      "max_passivity_excess": -0.01658518243850704
+    }
+  }
+}

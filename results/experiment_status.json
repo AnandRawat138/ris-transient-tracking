@@ -1,0 +1,21 @@
+{
+  "E0 solver validation (openEMS vs analytical)": "completed",
+  "E0b mesh convergence (+ reproduced pitfall)": "completed",
+  "E1/E2 surrogate comparison": "completed",
+  "E3 data efficiency": "completed",
+  "E4 generalisation": "completed",
+  "E5 dynamic characterisation (FDTD ring-down; modelled bias transition)": "completed",
+  "E6 communication continuity (simulation)": "completed",
+  "E7 robustness": "completed",
+  "E8 computational cost (CPU only)": "completed",
+  "E9 uncertainty quantification": "completed",
+  "E10 ablations": "completed",
+  "E11 statistics": "completed",
+  "HFSS (PyAEDT) cross-validation": "PENDING",
+  "CST cross-validation": "PENDING",
+  "VNA measurements of fabricated cell": "PENDING",
+  "Measured bias-switching transient (tau)": "PENDING",
+  "SDR link measurements during reconfiguration": "PENDING",
+  "GPU timing (torch CUDA build not installed)": "PENDING",
+  "Systematic literature search (IEEE Xplore/Scopus/WoS)": "PENDING"
+}

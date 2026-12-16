@@ -1,0 +1,35 @@
+# Varactor-loaded split-patch unit cell -- SIMULATION MODEL PARAMETERS.
+# These are modelling assumptions, not specifications of a fabricated prototype.
+dataset_version: "openems-v1"
+geometry_mm:
+  period: 12.0
+  patch_values: [9.0, 10.0, 11.0]   # patch side (geometric diversity for generalisation tests)
+  gap: 0.5                          # gap normal to y, bridged by the varactor
+  substrate_h: 1.6
+substrate:
+  name: FR-4 (nominal datasheet-class values, not measured)
+  eps_r: 4.3
+  tan_delta: 0.025                  # constant-conductivity model, exact at f_loss
+  f_loss_hz: 5.5e+9
+metal: PEC                          # conductor loss neglected (stated limitation)
+varactor_model:                     # series R-L-C equivalent circuit
+  L_s_nH: 0.4
+  C_min_pF: 0.15
+  C_max_pF: 2.5
+  n_C: 16                           # log-spaced
+  R_values_ohm: [1.0, 2.5, 5.0]
+frequency:
+  f_min_hz: 3.0e+9
+  f_max_hz: 8.0e+9
+  n_points: 251
+fdtd:
+  max_timesteps: 120000
+  end_criteria: 1.0e-5
+  mesh_xy_mm: 0.25
+  mesh_air_max_mm: 1.0
+  substrate_cells: 8                # from mesh-convergence study (results/metrics/openems_mesh_convergence.json)
+sweeps:
+  - {variant: reflective,   ground: true,  polarization: y, C: all,                     R: all}
+  - {variant: reflective,   ground: true,  polarization: x, C: [0.2, 0.4, 0.7, 1.0, 1.5, 2.5], R: [2.5]}
+  - {variant: transmissive, ground: false, polarization: y, C: [0.2, 0.4, 0.7, 1.0, 1.5, 2.5], R: [2.5]}
+  - {variant: transmissive, ground: false, polarization: x, C: [0.4, 1.5],               R: [2.5]}

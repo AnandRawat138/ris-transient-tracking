@@ -1,0 +1,13 @@
+variant,polarization,patch_mm,n_states
+reflective,x,9.0,6
+reflective,x,10.0,6
+reflective,x,11.0,6
+reflective,y,9.0,48
+reflective,y,10.0,48
+reflective,y,11.0,48
+transmissive,x,9.0,2
+transmissive,x,10.0,2
+transmissive,x,11.0,2
+transmissive,y,9.0,6
+transmissive,y,10.0,6
+transmissive,y,11.0,6

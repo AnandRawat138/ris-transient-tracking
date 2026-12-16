@@ -1,0 +1,41 @@
+{
+  "name": "openems_v1",
+  "content_hash": "9cf3dfc88e6e91e7",
+  "n_records": 46686,
+  "n_states": 186,
+  "sources": {
+    "full_wave_simulation": 46686
+  },
+  "provenance": {
+    "generator": "experiments/run_openems_sweep.py",
+    "validation": "results/metrics/openems_validation.json",
+    "solver": "openEMS 0.37.0, CSXCAD 0.7.0"
+  },
+  "columns": {
+    "experiment_id": "Identifier of the experiment / sweep that produced the record",
+    "state_id": "Surface-state (configuration) identifier; grouping key for splits",
+    "source": "Provenance category, one of ('analytical', 'full_wave_simulation', 'experimental', 'software_test')",
+    "solver": "Solver or instrument name and version",
+    "dataset_version": "Dataset version tag",
+    "variant": "reflective (ground-backed) or transmissive (no ground)",
+    "polarization": "Incident E-field direction ('x' or 'y')",
+    "patch_mm": "Patch side length",
+    "period_mm": "Unit-cell period",
+    "substrate_h_mm": "Substrate thickness",
+    "eps_r": "Substrate relative permittivity (model value)",
+    "tan_delta": "Substrate loss tangent (model value)",
+    "C_pF": "Varactor capacitance of the state",
+    "R_ohm": "Varactor series resistance",
+    "L_nH": "Varactor series inductance",
+    "freq_hz": "Frequency",
+    "gamma_re": "Re{reflection coefficient}, referenced to patch plane",
+    "gamma_im": "Im{reflection coefficient}",
+    "T_re": "Re{transmission coefficient} normalised to free space",
+    "T_im": "Im{transmission coefficient}",
+    "gamma_amp": "|Gamma|",
+    "gamma_phase_rad": "arg(Gamma) in (-pi, pi]",
+    "T_amp": "|T|",
+    "absorbed": "1 - |Gamma|^2 - |T|^2 (fraction of incident power dissipated)",
+    "uncertainty_abs": "Estimated absolute uncertainty of Gamma (method error floor or measurement)"
+  }
+}

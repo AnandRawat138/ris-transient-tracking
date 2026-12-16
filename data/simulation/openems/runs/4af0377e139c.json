@@ -1,0 +1,44 @@
+{
+  "run_id": "4af0377e139c",
+  "variant": "reflective",
+  "spec": {
+    "period_mm": 12.0,
+    "patch_mm": 10.0,
+    "gap_mm": 0.5,
+    "substrate_h_mm": 1.6,
+    "eps_r": 4.3,
+    "tan_delta": 0.025,
+    "f_loss_hz": 5500000000.0,
+    "ground": true,
+    "structure": "split_patch",
+    "C_pF": 2.5,
+    "R_ohm": 1.0,
+    "L_nH": 0.4,
+    "polarization": "y"
+  },
+  "fdtd": {
+    "f_min_hz": 3000000000.0,
+    "f_max_hz": 8000000000.0,
+    "n_points": 251,
+    "max_timesteps": 120000,
+    "end_criteria": 1e-05,
+    "mesh_xy_mm": 0.25,
+    "mesh_air_max_mm": 1.0,
+    "num_threads": 0,
+    "substrate_cells": 8
+  },
+  "provenance": {
+    "solver": "openEMS (FDTD)",
+    "solver_version": "openEMS 0.37.0, CSXCAD 0.7.0",
+    "python": "3.14.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "timestamp_utc": "2026-12-14T08:18:54Z",
+    "method": "PEC/PMC unit cell, normal incidence, soft plane-wave source, reference-run de-embedding"
+  },
+  "source": "full_wave_simulation",
+  "dataset_version": "openems-v1",
+  "wall_time_s": 12.463177899830043,
+  "n_cells": 256907,
+  "final_time_s": 5.95186828005e-09,
+  "probe_dt_s": 1.37139822121e-11
+}

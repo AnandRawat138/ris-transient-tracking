@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-multifunctional-ris"
+version = "0.1.0"
+description = "Physics-informed AI framework for a multifunctional reconfigurable intelligent metasurface: full-wave dataset, surrogates, dynamic characterisation and link-continuity simulation"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+dependencies = ["numpy", "scipy", "pandas", "scikit-learn", "xgboost", "torch", "matplotlib", "h5py", "PyQt6",
+                "scikit-rf", "pyvisa", "psutil", "PyYAML", "requests"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+hfss = ["ansys-aedt-core>=0.10"]
+
+[project.scripts]
+ris-app = "ris.application.main_window:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,185 @@
+{
+  "metric": "RMSE (all four outputs)",
+  "n_splits": 5,
+  "comparisons": [
+    {
+      "A": "PCNN (full)",
+      "B": "MLP (no physics)",
+      "mean_RMSE_A": 0.0059018065026216916,
+      "mean_RMSE_B": 0.004441851929248538,
+      "mean_diff_B_minus_A": -0.001459954573373155,
+      "diff_ci95": [
+        -0.0026160490234140993,
+        -0.0003038601233322103
+      ],
+      "cohens_dz": -0.9782387763817245,
+      "wilcoxon_p": 0.1875,
+      "paired_t_p": 0.09396356786980188,
+      "A_better_in_n_splits": 1,
+      "n": 5,
+      "per_state_seed0": {
+        "n_states": 28,
+        "median_diff": -0.002960209883229841,
+        "wilcoxon_p": 5.677342414855957e-06,
+        "A_better_fraction": 0.07142857142857142
+      },
+      "paired_t_p_holm": 0.3758542714792075
+    },
+    {
+      "A": "PCNN (full)",
+      "B": "XGBoost",
+      "mean_RMSE_A": 0.0059018065026216916,
+      "mean_RMSE_B": 0.11989608669951202,
+      "mean_diff_B_minus_A": 0.11399428019689033,
+      "diff_ci95": [
+        0.10054590037476532,
+        0.12744266001901536
+      ],
+      "cohens_dz": 6.527978386473555,
+      "wilcoxon_p": 0.0625,
+      "paired_t_p": 0.00012812351540125678,
+      "A_better_in_n_splits": 5,
+      "n": 5,
+      "per_state_seed0": {
+        "n_states": 28,
+        "median_diff": 0.03218014360989027,
+        "wilcoxon_p": 7.450580596923828e-09,
+        "A_better_fraction": 1.0
+      },
+      "paired_t_p_holm": 0.0008968646078087975
+    },
+    {
+      "A": "PCNN (full)",
+      "B": "Random forest",
+      "mean_RMSE_A": 0.0059018065026216916,
+      "mean_RMSE_B": 0.11465206693236189,
+      "mean_diff_B_minus_A": 0.10875026042974023,
+      "diff_ci95": [
+        0.07236705424738529,
+        0.14513346661209517
+      ],
+      "cohens_dz": 2.2980277252437116,
+      "wilcoxon_p": 0.0625,
+      "paired_t_p": 0.0067981235484769285,
+      "A_better_in_n_splits": 5,
+      "n": 5,
+      "per_state_seed0": {
+        "n_states": 28,
+        "median_diff": 0.03657582760575608,
+        "wilcoxon_p": 7.450580596923828e-09,
+        "A_better_fraction": 1.0
+      },
+      "paired_t_p_holm": 0.040788741290861574
+    },
+    {
+      "A": "PCNN (full)",
+      "B": "1-D CNN",
+      "mean_RMSE_A": 0.0059018065026216916,
+      "mean_RMSE_B": 0.011787487128650315,
+      "mean_diff_B_minus_A": 0.005885680626028624,
+      "diff_ci95": [
+        0.0038794844232808642,
+        0.008272898473581602
+      ],
+      "cohens_dz": 2.002097023822567,
+      "wilcoxon_p": 0.0625,
+      "paired_t_p": 0.011016698861860753,
+      "A_better_in_n_splits": 5,
+      "n": 5,
+      "paired_t_p_holm": 0.05508349430930377
+    },
+    {
+      "A": "MLP (no physics)",
+      "B": "XGBoost",
+      "mean_RMSE_A": 0.004441851929248538,
+      "mean_RMSE_B": 0.11989608669951202,
+      "mean_diff_B_minus_A": 0.11545423477026348,
+      "diff_ci95": [
+        0.10256654343264322,
+        0.12878576691411353
+      ],
+      "cohens_dz": 6.770139774772825,
+      "wilcoxon_p": 0.0625,
+      "paired_t_p": 0.00011099196773427011,
+      "A_better_in_n_splits": 5,
+      "n": 5,
+      "per_state_seed0": {
+        "n_states": 28,
+        "median_diff": 0.03530436417807105,
+        "wilcoxon_p": 7.450580596923828e-09,
+        "A_better_fraction": 1.0
+      },
+      "paired_t_p_holm": 0.0008879357418741609
+    },
+    {
+      "A": "PCNN (full)",
+      "B": "PCNN w/o passivity layer",
+      "mean_RMSE_A": 0.0059018065026216916,
+      "mean_RMSE_B": 0.005323053452791428,
+      "mean_diff_B_minus_A": -0.0005787530498302634,
+      "diff_ci95": [
+        -0.0016723906797227865,
+        0.00029287127558817375
+      ],
+      "cohens_dz": -0.4503690851079451,
+      "wilcoxon_p": 0.625,
+      "paired_t_p": 0.37088237324489715,
+      "A_better_in_n_splits": 2,
+      "n": 5,
+      "per_state_seed0": {
+        "n_states": 28,
+        "median_diff": -0.00201173196332693,
+        "wilcoxon_p": 0.0003418475389480591,
+        "A_better_fraction": 0.10714285714285714
+      },
+      "paired_t_p_holm": 0.7417647464897943
+    },
+    {
+      "A": "PCNN (full)",
+      "B": "PCNN w/o ECM prior",
+      "mean_RMSE_A": 0.0059018065026216916,
+      "mean_RMSE_B": 0.0062602188842093105,
+      "mean_diff_B_minus_A": 0.0003584123815876192,
+      "diff_ci95": [
+        -0.002059344392590355,
+        0.003110797336098807
+      ],
+      "cohens_dz": 0.10326368822614858,
+      "wilcoxon_p": 1.0,
+      "paired_t_p": 0.8287186009036248,
+      "A_better_in_n_splits": 3,
+      "n": 5,
+      "per_state_seed0": {
+        "n_states": 28,
+        "median_diff": -0.0029758486217910454,
+        "wilcoxon_p": 6.556510925292969e-07,
+        "A_better_fraction": 0.03571428571428571
+      },
+      "paired_t_p_holm": 0.8287186009036248
+    },
+    {
+      "A": "PCNN (full)",
+      "B": "PCNN w/o structural T=0",
+      "mean_RMSE_A": 0.0059018065026216916,
+      "mean_RMSE_B": 0.0048430769412915395,
+      "mean_diff_B_minus_A": -0.0010587295613301519,
+      "diff_ci95": [
+        -0.002282350506733576,
+        0.0001648913840732723
+      ],
+      "cohens_dz": -0.650710175519376,
+      "wilcoxon_p": 0.3125,
+      "paired_t_p": 0.21935400256878457,
+      "A_better_in_n_splits": 2,
+      "n": 5,
+      "per_state_seed0": {
+        "n_states": 28,
+        "median_diff": -0.0021190203627848335,
+        "wilcoxon_p": 7.450580596923828e-09,
+        "A_better_fraction": 0.0
+      },
+      "paired_t_p_holm": 0.6580620077063537
+    }
+  ],
+  "note": "Exact two-sided Wilcoxon with n=5 has minimum p=0.0625; per-split evidence is reported as win counts and effect sizes. Per-state tests on one split are not independent across splits."
+}

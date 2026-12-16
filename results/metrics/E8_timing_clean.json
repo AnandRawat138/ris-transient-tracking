@@ -1,0 +1,65 @@
+{
+  "cpu": "8 physical / 16 logical",
+  "torch": "2.13.0+cpu",
+  "cuda_usable_by_torch": false,
+  "n_test_points": 7028,
+  "gpu_note": "GPU utilisation not measured: installed torch build has no CUDA support",
+  "models": {
+    "Linear regression": {
+      "train_time_s": 0.006078199949115515,
+      "infer_total_s_median": 0.00017330003902316093,
+      "infer_per_point_us": 0.024658514374382604,
+      "cpu_util_mean_percent_of_one_core": 0.0,
+      "peak_rss_MB": 421.933056,
+      "gpu_peak_mem_MB": null
+    },
+    "Random forest": {
+      "train_time_s": 1.0906380000524223,
+      "infer_total_s_median": 0.24115359992720187,
+      "infer_per_point_us": 34.313261230392975,
+      "cpu_util_mean_percent_of_one_core": 1167.8166666666666,
+      "peak_rss_MB": 922.411008,
+      "gpu_peak_mem_MB": null
+    },
+    "XGBoost": {
+      "train_time_s": 3.9099889998324215,
+      "infer_total_s_median": 0.05371870007365942,
+      "infer_per_point_us": 7.643525906895194,
+      "cpu_util_mean_percent_of_one_core": 1374.1499999999999,
+      "peak_rss_MB": 506.089472,
+      "gpu_peak_mem_MB": null
+    },
+    "Gaussian process": {
+      "train_time_s": 141.92850159993395,
+      "infer_total_s_median": 0.7086004000157118,
+      "infer_per_point_us": 100.82532726461466,
+      "cpu_util_mean_percent_of_one_core": 208.45273556231007,
+      "peak_rss_MB": 1652.113408,
+      "gpu_peak_mem_MB": null
+    },
+    "MLP (no physics)": {
+      "train_time_s": 55.644441900076345,
+      "infer_total_s_median": 0.004053200129419565,
+      "infer_per_point_us": 0.5767217031046621,
+      "cpu_util_mean_percent_of_one_core": 764.1410071942446,
+      "peak_rss_MB": 566.607872,
+      "gpu_peak_mem_MB": null
+    },
+    "PCNN (full)": {
+      "train_time_s": 61.64128339989111,
+      "infer_total_s_median": 0.005763099994510412,
+      "infer_per_point_us": 0.8200199195376227,
+      "cpu_util_mean_percent_of_one_core": 793.4779220779221,
+      "peak_rss_MB": 569.913344,
+      "gpu_peak_mem_MB": null
+    },
+    "1-D CNN": {
+      "train_time_s": 59.71435060002841,
+      "infer_total_s_median": 0.0018413001671433449,
+      "infer_per_point_us": 0.26199490141481857,
+      "cpu_util_mean_percent_of_one_core": 792.2661073825504,
+      "peak_rss_MB": 583.892992,
+      "gpu_peak_mem_MB": null
+    }
+  }
+}
