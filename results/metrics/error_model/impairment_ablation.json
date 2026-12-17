@@ -1,0 +1,74 @@
+{
+ "none": {
+  "conventional": {
+   "sim_pct": 39.73229188768536,
+   "model_pct": 39.716741387555835
+  },
+  "pilot_interp": {
+   "sim_pct": 4.782847669787954,
+   "model_pct": 4.7368002957039455
+  },
+  "lut_temporal": {
+   "sim_pct": 2.7359292730479554,
+   "model_pct": 2.7284801350156402
+  },
+  "lut_temporal+pilot": {
+   "sim_pct": 0.6708973845980082,
+   "model_pct": 0.6736482015631748
+  }
+ },
+ "noise": {
+  "conventional": {
+   "sim_pct": 39.744757755037284,
+   "model_pct": 39.716741387555835
+  },
+  "pilot_interp": {
+   "sim_pct": 5.419488958475116,
+   "model_pct": 4.7368002957039455
+  },
+  "lut_temporal": {
+   "sim_pct": 3.230394176717539,
+   "model_pct": 2.7284801350156402
+  },
+  "lut_temporal+pilot": {
+   "sim_pct": 2.522641961428544,
+   "model_pct": 0.6736482015631748
+  }
+ },
+ "phase_noise": {
+  "conventional": {
+   "sim_pct": 39.732296265780484,
+   "model_pct": 39.716741387555835
+  },
+  "pilot_interp": {
+   "sim_pct": 4.782679399294184,
+   "model_pct": 4.7368002957039455
+  },
+  "lut_temporal": {
+   "sim_pct": 2.735964809996899,
+   "model_pct": 2.7284801350156402
+  },
+  "lut_temporal+pilot": {
+   "sim_pct": 0.6709083411762645,
+   "model_pct": 0.6736482015631748
+  }
+ },
+ "iq_imbalance": {
+  "conventional": {
+   "sim_pct": 39.97473683232582,
+   "model_pct": 39.716741387555835
+  },
+  "pilot_interp": {
+   "sim_pct": 5.097346242029194,
+   "model_pct": 4.7368002957039455
+  },
+  "lut_temporal": {
+   "sim_pct": 5.421258264332563,
+   "model_pct": 2.7284801350156402
+  },
+  "lut_temporal+pilot": {
+   "sim_pct": 3.9957114581718454,
+   "model_pct": 0.6736482015631748
+  }
+ }
+}

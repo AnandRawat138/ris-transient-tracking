@@ -175,3 +175,18 @@ def test_coupling_perturbation_vanishes_on_uniform_surface():
     G[2] = -0.5 + 0.1j                      # edge element (0,2): 2 neighbours
     assert (np.abs(op(G) - G).sum(1) > 1e-12).sum() == 1 + 2
     assert np.allclose(coupling_operator(geo, f, 0.0)(G), G)
+
+
+def test_side_information_receiver_is_phase_reference_invariant():
+    """A perfect predicted trajectory must give genie-level EVM even with oscillator phase noise:
+    the predicted change has to be aligned to the phase of the pilot estimate."""
+    import numpy as np
+    from ris.communication.link import LinkConfig, simulate_link
+    cfg = LinkConfig(n_symbols=60, modulation="16QAM", phase_noise_linewidth_hz=2000.0, inr_db=-40,
+                     iq_amp_imbalance_db=0.0, iq_phase_imbalance_deg=0.0, tx_power_dbm=30.0, seed=3)
+    ns, nsc = cfg.n_symbols, cfg.n_subcarriers
+    t = np.arange(ns)[:, None]
+    k = np.arange(nsc)[None, :]
+    H = (1 + 0.5 * np.exp(1j * 0.2 * k) * (t > 15)) * 1e-3     # abrupt change inside a packet
+    res = simulate_link(H, cfg, side_info={"perfect": H.copy()})
+    assert np.sqrt(np.mean(res.evm_rms["perfect"] ** 2)) < 2 * np.sqrt(np.mean(res.evm_rms["genie"] ** 2)) + 0.01

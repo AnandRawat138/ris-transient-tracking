@@ -19,26 +19,26 @@ Scenario notes: 40 packets per run; transition packets per run {'5.0': 1, '1.0':
 | kalman_q0.001 | none | 41.29 [39.83, 42.80] | 60.52 | 718/1200 | 30/30 (100.0 %, [88.6, 100.0]) |
 | kalman_q0.01 | none | 41.38 [39.91, 42.89] | 52.11 | 773/1200 | 30/30 (100.0 %, [88.6, 100.0]) |
 | kalman_q0.1 | none | 41.41 [39.93, 42.93] | 72.14 | 900/1200 | 30/30 (100.0 %, [88.6, 100.0]) |
-| lut_step | schedule | 12.84 [9.79, 16.38] | 4.20 | 12/1200 | 12/30 (40.0 %, [24.6, 57.7]) |
-| ai_step | schedule | 12.83 [9.78, 16.40] | 4.14 | 10/1200 | 10/30 (33.3 %, [19.2, 51.2]) |
-| lut_temporal | schedule | 14.07 [10.81, 17.70] | 4.20 | 12/1200 | 12/30 (40.0 %, [24.6, 57.7]) |
-| ai_temporal | schedule | 13.16 [9.71, 16.96] | 4.14 | 10/1200 | 10/30 (33.3 %, [19.2, 51.2]) |
-| lut_temporal+pilot | schedule | 6.74 [6.03, 7.45] | 4.44 | 4/1200 | 2/30 (6.7 %, [1.8, 21.3]) |
-| ai_temporal+pilot | schedule | 6.91 [6.15, 7.67] | 4.44 | 4/1200 | 2/30 (6.7 %, [1.8, 21.3]) |
+| lut_step | schedule | 4.79 [4.49, 5.11] | 3.52 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| ai_step | schedule | 6.37 [5.94, 6.83] | 3.47 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| lut_temporal | schedule | 5.35 [5.00, 5.69] | 3.52 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| ai_temporal | schedule | 4.62 [4.33, 4.91] | 3.47 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| lut_temporal+pilot | schedule | 5.19 [4.81, 5.58] | 4.37 | 3/1200 | 1/30 (3.3 %, [0.6, 16.7]) |
+| ai_temporal+pilot | schedule | 5.27 [4.89, 5.66] | 4.37 | 3/1200 | 1/30 (3.3 %, [0.6, 16.7]) |
 
 Paired exact McNemar on transition packets (errors only under a / only under b, p):
 
-- ai_temporal vs conventional: 0 / 20, p = 1.91e-06
-- lut_temporal vs conventional: 0 / 18, p = 7.63e-06
-- ai_temporal vs lut_temporal: 0 / 2, p = 0.5
-- lut_temporal+pilot vs ai_temporal: 0 / 8, p = 0.00781
+- ai_temporal vs conventional: 0 / 30, p = 1.86e-09
+- lut_temporal vs conventional: 0 / 30, p = 1.86e-09
+- ai_temporal vs lut_temporal: 0 / 0, p = 1
+- lut_temporal+pilot vs ai_temporal: 1 / 0, p = 1
 - pilot_interp vs conventional: 0 / 27, p = 1.49e-08
-- pilot_interp vs ai_temporal: 1 / 8, p = 0.0391
-- lut_temporal+pilot vs pilot_interp: 0 / 1, p = 1
+- pilot_interp vs ai_temporal: 3 / 0, p = 0.25
+- lut_temporal+pilot vs pilot_interp: 0 / 2, p = 0.5
 - rls_l0.9 vs conventional: 0 / 0, p = 1
 - kalman_q0.0001 vs conventional: 0 / 0, p = 1
-- ai_temporal vs rls_l0.9: 0 / 20, p = 1.91e-06
-- ai_temporal vs kalman_q0.0001: 0 / 20, p = 1.91e-06
+- ai_temporal vs rls_l0.9: 0 / 30, p = 1.86e-09
+- ai_temporal vs kalman_q0.0001: 0 / 30, p = 1.86e-09
 
 ## tau = 1 us, QPSK (30 runs)
 
@@ -55,12 +55,12 @@ Paired exact McNemar on transition packets (errors only under a / only under b, 
 | kalman_q0.001 | none | 41.24 [40.07, 42.58] | 19.74 | 20/1200 | 20/30 (66.7 %, [48.8, 80.8]) |
 | kalman_q0.01 | none | 41.30 [40.13, 42.63] | 32.97 | 28/1200 | 28/30 (93.3 %, [78.7, 98.2]) |
 | kalman_q0.1 | none | 41.31 [40.14, 42.64] | 38.64 | 28/1200 | 28/30 (93.3 %, [78.7, 98.2]) |
-| lut_step | schedule | 12.64 [9.41, 16.54] | 3.69 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
-| ai_step | schedule | 12.57 [9.28, 16.46] | 3.62 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
-| lut_temporal | schedule | 13.98 [10.58, 17.91] | 3.69 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
-| ai_temporal | schedule | 12.96 [9.32, 17.12] | 3.62 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
-| lut_temporal+pilot | schedule | 5.98 [5.28, 6.74] | 3.53 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
-| ai_temporal+pilot | schedule | 6.13 [5.40, 6.92] | 3.53 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| lut_step | schedule | 3.96 [3.72, 4.26] | 2.91 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| ai_step | schedule | 5.63 [5.21, 6.07] | 2.85 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| lut_temporal | schedule | 4.84 [4.54, 5.19] | 2.91 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| ai_temporal | schedule | 3.86 [3.61, 4.14] | 2.85 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| lut_temporal+pilot | schedule | 4.24 [4.01, 4.50] | 3.45 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
+| ai_temporal+pilot | schedule | 4.29 [4.05, 4.57] | 3.45 | 0/1200 | 0/30 (0.0 %, [-0.0, 11.4]) |
 
 Paired exact McNemar on transition packets (errors only under a / only under b, p):
 
@@ -91,26 +91,26 @@ Paired exact McNemar on transition packets (errors only under a / only under b, 
 | kalman_q0.001 | none | 17.26 [16.36, 18.24] | 8.91 | 1221/12000 | 99/300 (33.0 %, [27.9, 38.5]) |
 | kalman_q0.01 | none | 16.49 [15.69, 17.33] | 12.35 | 2783/12000 | 112/300 (37.3 %, [32.1, 42.9]) |
 | kalman_q0.1 | none | 16.92 [16.11, 17.76] | 17.56 | 4661/12000 | 124/300 (41.3 %, [35.9, 47.0]) |
-| lut_step | schedule | 22.01 [21.42, 22.61] | 3.57 | 186/12000 | 180/300 (60.0 %, [54.4, 65.4]) |
-| ai_step | schedule | 22.98 [22.39, 23.64] | 3.56 | 214/12000 | 208/300 (69.3 %, [63.9, 74.3]) |
-| lut_temporal | schedule | 14.01 [13.05, 14.97] | 3.57 | 111/12000 | 105/300 (35.0 %, [29.8, 40.6]) |
-| ai_temporal | schedule | 12.93 [11.92, 13.94] | 3.56 | 108/12000 | 102/300 (34.0 %, [28.9, 39.5]) |
-| lut_temporal+pilot | schedule | 6.77 [6.50, 7.07] | 4.43 | 38/12000 | 21/300 (7.0 %, [4.6, 10.5]) |
-| ai_temporal+pilot | schedule | 6.90 [6.62, 7.22] | 4.43 | 40/12000 | 23/300 (7.7 %, [5.2, 11.2]) |
+| lut_step | schedule | 21.97 [21.55, 22.40] | 3.52 | 193/12000 | 187/300 (62.3 %, [56.7, 67.6]) |
+| ai_step | schedule | 24.25 [23.76, 24.75] | 3.52 | 246/12000 | 240/300 (80.0 %, [75.1, 84.1]) |
+| lut_temporal | schedule | 6.29 [6.19, 6.39] | 3.52 | 11/12000 | 5/300 (1.7 %, [0.7, 3.8]) |
+| ai_temporal | schedule | 5.00 [4.91, 5.09] | 3.52 | 10/12000 | 4/300 (1.3 %, [0.5, 3.4]) |
+| lut_temporal+pilot | schedule | 5.46 [5.34, 5.58] | 4.43 | 21/12000 | 4/300 (1.3 %, [0.5, 3.4]) |
+| ai_temporal+pilot | schedule | 5.52 [5.40, 5.64] | 4.43 | 21/12000 | 4/300 (1.3 %, [0.5, 3.4]) |
 
 Paired exact McNemar on transition packets (errors only under a / only under b, p):
 
-- ai_temporal vs conventional: 0 / 198, p = 4.98e-60
-- lut_temporal vs conventional: 0 / 195, p = 3.98e-59
-- ai_temporal vs lut_temporal: 1 / 4, p = 0.375
-- lut_temporal+pilot vs ai_temporal: 0 / 81, p = 8.27e-25
+- ai_temporal vs conventional: 0 / 296, p = 1.57e-89
+- lut_temporal vs conventional: 0 / 295, p = 3.14e-89
+- ai_temporal vs lut_temporal: 0 / 1, p = 1
+- lut_temporal+pilot vs ai_temporal: 2 / 2, p = 1
 - pilot_interp vs conventional: 0 / 261, p = 5.4e-79
-- pilot_interp vs ai_temporal: 18 / 81, p = 1.01e-10
-- lut_temporal+pilot vs pilot_interp: 7 / 25, p = 0.0021
+- pilot_interp vs ai_temporal: 36 / 1, p = 5.53e-10
+- lut_temporal+pilot vs pilot_interp: 1 / 36, p = 5.53e-10
 - rls_l0.3 vs conventional: 0 / 30, p = 1.86e-09
 - kalman_q0.01 vs conventional: 0 / 188, p = 5.1e-57
-- ai_temporal vs rls_l0.3: 5 / 173, p = 7.56e-45
-- ai_temporal vs kalman_q0.01: 48 / 58, p = 0.382
+- ai_temporal vs rls_l0.3: 0 / 266, p = 1.69e-80
+- ai_temporal vs kalman_q0.01: 0 / 108, p = 6.16e-33
 
 ## tau = 5 us, QPSK (300 runs)
 
@@ -127,12 +127,12 @@ Paired exact McNemar on transition packets (errors only under a / only under b, 
 | kalman_q0.001 | none | 12.86 [12.58, 13.16] | 5.05 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
 | kalman_q0.01 | none | 12.07 [11.83, 12.34] | 5.92 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
 | kalman_q0.1 | none | 12.02 [11.78, 12.28] | 6.09 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
-| lut_step | schedule | 21.82 [21.26, 22.42] | 2.95 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
-| ai_step | schedule | 22.80 [22.21, 23.43] | 2.94 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
-| lut_temporal | schedule | 13.67 [12.71, 14.65] | 2.95 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
-| ai_temporal | schedule | 12.50 [11.49, 13.51] | 2.94 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
-| lut_temporal+pilot | schedule | 5.81 [5.54, 6.10] | 3.50 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
-| ai_temporal+pilot | schedule | 5.93 [5.64, 6.23] | 3.50 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
+| lut_step | schedule | 21.78 [21.36, 22.21] | 2.89 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
+| ai_step | schedule | 24.07 [23.57, 24.57] | 2.89 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
+| lut_temporal | schedule | 5.70 [5.60, 5.81] | 2.89 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
+| ai_temporal | schedule | 4.17 [4.08, 4.25] | 2.89 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
+| lut_temporal+pilot | schedule | 4.28 [4.18, 4.38] | 3.49 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
+| ai_temporal+pilot | schedule | 4.29 [4.19, 4.39] | 3.49 | 0/12000 | 0/300 (0.0 %, [0.0, 1.3]) |
 
 Paired exact McNemar on transition packets (errors only under a / only under b, p):
 
@@ -163,26 +163,26 @@ Paired exact McNemar on transition packets (errors only under a / only under b, 
 | kalman_q0.001 | none | 6.19 [6.02, 6.39] | 6.26 | 20/1200 | 1/90 (1.1 %, [0.2, 6.0]) |
 | kalman_q0.01 | none | 8.03 [7.37, 8.91] | 9.94 | 138/1200 | 4/90 (4.4 %, [1.7, 10.9]) |
 | kalman_q0.1 | none | 9.07 [8.05, 10.34] | 13.17 | 263/1200 | 11/90 (12.2 %, [7.0, 20.6]) |
-| lut_step | schedule | 18.51 [16.39, 20.60] | 3.43 | 23/1200 | 23/90 (25.6 %, [17.7, 35.4]) |
-| ai_step | schedule | 19.87 [17.44, 22.24] | 3.43 | 26/1200 | 26/90 (28.9 %, [20.5, 39.0]) |
-| lut_temporal | schedule | 5.46 [4.81, 6.26] | 3.43 | 4/1200 | 4/90 (4.4 %, [1.7, 10.9]) |
-| ai_temporal | schedule | 5.15 [4.47, 6.00] | 3.43 | 4/1200 | 4/90 (4.4 %, [1.7, 10.9]) |
-| lut_temporal+pilot | schedule | 4.57 [4.36, 4.78] | 4.34 | 2/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
-| ai_temporal+pilot | schedule | 4.59 [4.38, 4.81] | 4.34 | 2/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| lut_step | schedule | 23.33 [22.08, 24.79] | 3.43 | 32/1200 | 32/90 (35.6 %, [26.4, 45.9]) |
+| ai_step | schedule | 25.40 [23.97, 27.04] | 3.43 | 32/1200 | 32/90 (35.6 %, [26.4, 45.9]) |
+| lut_temporal | schedule | 3.87 [3.71, 4.04] | 3.43 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| ai_temporal | schedule | 3.65 [3.49, 3.82] | 3.43 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| lut_temporal+pilot | schedule | 4.41 [4.23, 4.61] | 4.34 | 2/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| ai_temporal+pilot | schedule | 4.42 [4.24, 4.62] | 4.34 | 2/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
 
 Paired exact McNemar on transition packets (errors only under a / only under b, p):
 
-- ai_temporal vs conventional: 0 / 28, p = 7.45e-09
-- lut_temporal vs conventional: 0 / 28, p = 7.45e-09
+- ai_temporal vs conventional: 0 / 32, p = 4.66e-10
+- lut_temporal vs conventional: 0 / 32, p = 4.66e-10
 - ai_temporal vs lut_temporal: 0 / 0, p = 1
-- lut_temporal+pilot vs ai_temporal: 0 / 4, p = 0.125
+- lut_temporal+pilot vs ai_temporal: 0 / 0, p = 1
 - pilot_interp vs conventional: 0 / 32, p = 4.66e-10
-- pilot_interp vs ai_temporal: 0 / 4, p = 0.125
+- pilot_interp vs ai_temporal: 0 / 0, p = 1
 - lut_temporal+pilot vs pilot_interp: 0 / 0, p = 1
 - rls_l0.3 vs conventional: 0 / 32, p = 4.66e-10
 - kalman_q0.0001 vs conventional: 0 / 32, p = 4.66e-10
-- ai_temporal vs rls_l0.3: 4 / 0, p = 0.125
-- ai_temporal vs kalman_q0.0001: 4 / 0, p = 0.125
+- ai_temporal vs rls_l0.3: 0 / 0, p = 1
+- ai_temporal vs kalman_q0.0001: 0 / 0, p = 1
 
 ## tau = 20 us, QPSK (30 runs)
 
@@ -199,12 +199,12 @@ Paired exact McNemar on transition packets (errors only under a / only under b, 
 | kalman_q0.001 | none | 5.16 [5.04, 5.31] | 4.94 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
 | kalman_q0.01 | none | 5.97 [5.81, 6.15] | 5.78 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
 | kalman_q0.1 | none | 6.13 [5.96, 6.33] | 5.94 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
-| lut_step | schedule | 18.34 [16.28, 20.43] | 2.81 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
-| ai_step | schedule | 19.70 [17.30, 22.02] | 2.81 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
-| lut_temporal | schedule | 5.04 [4.36, 5.89] | 2.82 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
-| ai_temporal | schedule | 4.69 [3.97, 5.60] | 2.82 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
-| lut_temporal+pilot | schedule | 3.63 [3.46, 3.80] | 3.43 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
-| ai_temporal+pilot | schedule | 3.65 [3.47, 3.82] | 3.43 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| lut_step | schedule | 23.16 [21.95, 24.57] | 2.81 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| ai_step | schedule | 25.21 [23.84, 26.82] | 2.81 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| lut_temporal | schedule | 3.27 [3.15, 3.40] | 2.81 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| ai_temporal | schedule | 3.00 [2.88, 3.13] | 2.81 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| lut_temporal+pilot | schedule | 3.45 [3.31, 3.62] | 3.43 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
+| ai_temporal+pilot | schedule | 3.46 [3.31, 3.63] | 3.43 | 0/1200 | 0/90 (0.0 %, [0.0, 4.1]) |
 
 Paired exact McNemar on transition packets (errors only under a / only under b, p):
 
@@ -235,12 +235,12 @@ Paired exact McNemar on transition packets (errors only under a / only under b, 
 | kalman_q0.001 | none | 5.92 [5.69, 6.27] | 6.26 | 20/1200 | 4/210 (1.9 %, [0.7, 4.8]) |
 | kalman_q0.01 | none | 8.26 [7.28, 9.53] | 9.85 | 133/1200 | 19/210 (9.0 %, [5.9, 13.7]) |
 | kalman_q0.1 | none | 9.29 [7.92, 11.00] | 13.03 | 237/1200 | 24/210 (11.4 %, [7.8, 16.4]) |
-| lut_step | schedule | 15.50 [13.49, 17.31] | 3.43 | 24/1200 | 24/210 (11.4 %, [7.8, 16.4]) |
-| ai_step | schedule | 16.52 [14.26, 18.55] | 3.43 | 26/1200 | 26/210 (12.4 %, [8.6, 17.5]) |
-| lut_temporal | schedule | 4.07 [3.75, 4.43] | 3.43 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| ai_temporal | schedule | 4.01 [3.68, 4.39] | 3.43 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| lut_temporal+pilot | schedule | 4.28 [4.13, 4.44] | 4.34 | 2/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| ai_temporal+pilot | schedule | 4.29 [4.14, 4.45] | 4.34 | 2/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| lut_step | schedule | 19.74 [18.68, 20.98] | 3.43 | 34/1200 | 34/210 (16.2 %, [11.8, 21.8]) |
+| ai_step | schedule | 21.27 [20.07, 22.67] | 3.43 | 34/1200 | 34/210 (16.2 %, [11.8, 21.8]) |
+| lut_temporal | schedule | 3.44 [3.33, 3.57] | 3.43 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| ai_temporal | schedule | 3.42 [3.30, 3.55] | 3.43 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| lut_temporal+pilot | schedule | 4.25 [4.10, 4.42] | 4.34 | 2/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| ai_temporal+pilot | schedule | 4.25 [4.10, 4.42] | 4.34 | 2/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
 
 Paired exact McNemar on transition packets (errors only under a / only under b, p):
 
@@ -271,12 +271,12 @@ Paired exact McNemar on transition packets (errors only under a / only under b, 
 | kalman_q0.001 | none | 4.81 [4.71, 4.95] | 4.93 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
 | kalman_q0.01 | none | 5.63 [5.49, 5.82] | 5.78 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
 | kalman_q0.1 | none | 5.80 [5.64, 5.99] | 5.94 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| lut_step | schedule | 15.33 [13.33, 17.13] | 2.81 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| ai_step | schedule | 16.35 [14.10, 18.37] | 2.81 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| lut_temporal | schedule | 3.58 [3.24, 3.97] | 2.81 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| ai_temporal | schedule | 3.51 [3.16, 3.91] | 2.81 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| lut_temporal+pilot | schedule | 3.40 [3.29, 3.52] | 3.42 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
-| ai_temporal+pilot | schedule | 3.40 [3.30, 3.53] | 3.42 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| lut_step | schedule | 19.58 [18.56, 20.79] | 2.81 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| ai_step | schedule | 21.11 [19.95, 22.46] | 2.81 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| lut_temporal | schedule | 2.85 [2.77, 2.96] | 2.81 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| ai_temporal | schedule | 2.82 [2.74, 2.93] | 2.81 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| lut_temporal+pilot | schedule | 3.37 [3.26, 3.49] | 3.42 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
+| ai_temporal+pilot | schedule | 3.37 [3.26, 3.49] | 3.42 | 0/1200 | 0/210 (0.0 %, [0.0, 1.8]) |
 
 Paired exact McNemar on transition packets (errors only under a / only under b, p):
 

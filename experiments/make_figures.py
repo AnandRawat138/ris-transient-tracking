@@ -551,12 +551,57 @@ def fig14_compute():
     save(fig, "fig14_computational_cost")
 
 
+def fig16_error_model():
+    """E6d: model vs simulation across tau (a) and the transition distortion D_r per receiver (b)."""
+    d = json.loads((MET / "error_model/summary.json").read_text())
+    sm = pd.DataFrame(d["summary"])
+    lab = {"conventional": "packet pilot", "pilot_interp": "pilot tones", "lut_temporal": "schedule + LUT",
+           "lut_temporal+pilot": "schedule + LUT + pilots"}
+    fig, axs = plt.subplots(1, 2, figsize=(style.COL2, 2.2), gridspec_kw={"width_ratios": [1.5, 1]})
+    for i, (r, name) in enumerate(lab.items()):
+        g = sm[sm.receiver == r].sort_values("tau_us")
+        axs[0].plot(g.tau_us, g.evm_pred_pct, "-", color=C[i], lw=1.0, label=name)
+        axs[0].plot(g.tau_us, g.evm_sim_pct, "o", color=C[i], ms=3.5, mfc="none")
+    axs[0].plot([], [], "k-", lw=1.0, label="model (lines)")
+    axs[0].plot([], [], "ko", ms=3.5, mfc="none", label="simulation (markers)")
+    axs[0].set_xscale("log")
+    axs[0].set_yscale("log")
+    axs[0].set_xlabel(r"bias time constant $\tau$ ($\mu$s)")
+    axs[0].set_ylabel("16QAM EVM during transition (%)")
+    axs[0].set_yticks([3, 5, 10, 20, 40])
+    axs[0].set_yticklabels(["3", "5", "10", "20", "40"])
+    axs[0].minorticks_off()
+    axs[0].set_xticks([1, 5, 20, 50])
+    axs[0].set_xticklabels(["1", "5", "20", "50"])
+    axs[0].legend(fontsize=5.2, frameon=False, ncol=2, loc="center left", bbox_to_anchor=(0.0, 0.66))
+    axs[0].set_title("(a) model vs simulation", fontsize=7)
+    taus = sorted(sm.tau_us.unique())
+    w = 0.8 / len(taus)
+    for j, tau in enumerate(taus):
+        g = sm[sm.tau_us == tau].set_index("receiver")
+        y = np.arange(len(lab))[::-1] + (j - (len(taus) - 1) / 2) * w
+        axs[1].barh(y, [g.loc[k, "D_pct"] for k in lab], height=w, color=str(0.8 - 0.25 * j),
+                    label=rf"$\tau$ = {tau:g} $\mu$s")
+    axs[1].set_yticks(np.arange(len(lab))[::-1])
+    axs[1].set_yticklabels(list(lab.values()))
+    axs[1].set_xscale("log")
+    axs[1].set_xticks([0.1, 1, 10])
+    axs[1].set_xticklabels(["0.1", "1", "10"])
+    axs[1].set_xlabel(r"transition distortion $D_r$ (%)")
+    axs[1].legend(fontsize=5.2, frameon=False, loc="lower right")
+    axs[1].tick_params(axis="y", labelsize=6)
+    axs[1].set_title("(b) distortion left by each receiver", fontsize=7)
+    fig.tight_layout()
+    save(fig, "fig16_error_model")
+
+
 def main():
     jobs = [fig01_framework, fig03_simulation_workflow, fig04_pcnn, fig05_dataset, fig15_setup,
             fig00_validation, lambda: fig06_freq_response(load_df()), lambda: fig06_compact(load_df()), fig07_pred_vs_ref, fig08_errors, fig09_dynamic,
-            fig10_comms, fig11_learning, fig12_calibration, fig_learn_unc, fig13_ablation, fig14_compute]
+            fig10_comms, fig11_learning, fig12_calibration, fig_learn_unc, fig13_ablation, fig14_compute,
+            fig16_error_model]
     names = ["fig01", "fig03", "fig04", "fig05", "fig15", "fig00", "fig06", "fig06c", "fig07", "fig08", "fig09",
-             "fig10", "fig11", "fig12", "fig11b", "fig13", "fig14"]
+             "fig10", "fig11", "fig12", "fig11b", "fig13", "fig14", "fig16"]
     for n, j in zip(names, jobs):
         try:
             j()

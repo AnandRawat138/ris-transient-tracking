@@ -344,6 +344,8 @@ def fault_detection(sr_true, sur, f, n_trials, quick):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true")
+    ap.add_argument("--saved-surrogates", action="store_true",
+                    help="load models/surrogate_{PCNN,MLP}.pt instead of retraining")
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s",
@@ -363,8 +365,12 @@ def main():
     fam = df[(df.patch_mm == 10.0) & (df.R_ohm == 2.5) & (df.polarization == "y") & (df.variant == "reflective")]
     template = fam.iloc[0][["patch_mm", "R_ohm", "L_nH", "polarization", "variant", "substrate_h_mm", "eps_r",
                             "tan_delta", "period_mm"]]
-    ens_p, prior_p = train_surrogate(df, PhysicsConfig(True, True, True), a.quick, "PCNN")
-    ens_m, _ = train_surrogate(df, PhysicsConfig(False, False, False), a.quick, "MLP")
+    if a.saved_surrogates:
+        ens_p, prior_p = load_surrogate(df, PhysicsConfig(True, True, True), "PCNN")
+        ens_m, _ = load_surrogate(df, PhysicsConfig(False, False, False), "MLP")
+    else:
+        ens_p, prior_p = train_surrogate(df, PhysicsConfig(True, True, True), a.quick, "PCNN")
+        ens_m, _ = train_surrogate(df, PhysicsConfig(False, False, False), a.quick, "MLP")
     sur_p, sur_m = SurrogateResponse(ens_p, prior_p, template), SurrogateResponse(ens_m, None, template)
     # surrogate accuracy on the family incl. unseen mid-points (5.8 GHz)
     if mid:

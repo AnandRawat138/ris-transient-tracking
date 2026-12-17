@@ -1,0 +1,28 @@
+{
+ "n_subcarriers": 64,
+ "n_pilot_tones": 4,
+ "symbol_time_us": 4.0,
+ "pilot_tone_fraction_pct": 6.25,
+ "preamble_fraction_pct": 10.0,
+ "extra_pilot_overhead_pct": 0.0,
+ "transition_symbols": 7,
+ "cmac_per_symbol": {
+  "conventional": 0,
+  "pilot_interp": 140,
+  "rls": 192,
+  "kalman": 768,
+  "schedule_lut_online": 128,
+  "hybrid_online": 268
+ },
+ "schedule_precompute_cmac": 131072,
+ "schedule_precompute_per_symbol_cmac": 18724.571428571428,
+ "lut_entries_complex": 1024,
+ "pcnn_points_per_transition": 131072,
+ "pcnn_time_per_transition_ms": 107.48165089363528,
+ "pcnn_infer_per_point_us": 0.8200199195376227,
+ "schedule_message_bits": 1056,
+ "cascaded_coeffs_complex": 16384,
+ "cascaded_training_symbols_min": 257,
+ "cascaded_training_time_us": 1028.0,
+ "transition_time_us": 25.5
+}

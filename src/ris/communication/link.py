@@ -153,7 +153,9 @@ def simulate_link(H_true: np.ndarray, cfg: LinkConfig, H_ai: np.ndarray | None =
     Side-information receivers (``H_ai`` -> receiver "ai_assisted"; ``side_info`` maps
     receiver name -> array): each array is a *predicted* channel trajectory (n_symbols, n_sc)
     of the RIS part; the receiver adds its change since the packet pilot to the pilot LS
-    estimate. The prediction can come from a learned surrogate or from a plain lookup table.
+    estimate, after aligning the change to the phase reference of that estimate (the estimate
+    includes the oscillator phase at the pilot). The prediction can come from a learned
+    surrogate or from a plain lookup table.
 
     Conventional tracking receivers without side information (``trackers`` maps receiver
     name -> spec dict with key ``kind``):
@@ -243,12 +245,12 @@ def simulate_link(H_true: np.ndarray, cfg: LinkConfig, H_ai: np.ndarray | None =
             elif r == "conventional":
                 Hh = np.sqrt(es) * H_est
             elif r in side:
-                Hh = np.sqrt(es) * (H_est + side[r][s] - side[r][pilot_sym])
+                Hh = np.sqrt(es) * (H_est + _aligned_change(H_est, side[r], s, pilot_sym))
             else:
                 spec = trackers[r]
                 if spec["kind"] == "pilot_interp":
                     base = H_est if spec.get("side") is None else \
-                        H_est + side[spec["side"]][s] - side[spec["side"]][pilot_sym]
+                        H_est + _aligned_change(H_est, side[spec["side"]], s, pilot_sym)
                     ratio = y[pm] / (np.sqrt(es) * base[pm] * x[pm])
                     Hh = np.sqrt(es) * base * _fit_pilot_ratio(ratio, k_p, nsc, spec.get("deg", 1))
                 else:
@@ -274,6 +276,16 @@ def simulate_link(H_true: np.ndarray, cfg: LinkConfig, H_ai: np.ndarray | None =
         res.evm_rms[r][m] = np.interp(np.flatnonzero(m), np.flatnonzero(~m), res.evm_rms[r][~m])
         res.ber[r] = res.ber[r][~np.isnan(res.ber[r])]
     return res
+
+
+def _aligned_change(H_est: np.ndarray, P: np.ndarray, s: int, p: int) -> np.ndarray:
+    """Predicted change P[s] - P[p], rotated to the phase reference of the pilot estimate.
+
+    The LS estimate H_est carries the receiver's oscillator phase at the pilot symbol; the
+    prediction P has no such phase, so its change is aligned to H_est (common-phase LS fit
+    between H_est and P[p]) before it is added."""
+    rot = np.exp(1j * np.angle(np.sum(H_est * np.conj(P[p]))))
+    return rot * (P[s] - P[p])
 
 
 def _tracker_predict(st: dict, name: str, spec: dict) -> np.ndarray:

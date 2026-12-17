@@ -1,0 +1,3203 @@
+{
+  "args": {
+    "quick": false,
+    "n_mc": 100,
+    "n_cal": 50,
+    "resummarise": true,
+    "coupling_size": false
+  },
+  "conditions": [
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "nominal"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": -8e-06,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "sched_dt-8us"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": -2e-06,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "sched_dt-2us"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 2e-06,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "sched_dt+2us"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 8e-06,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "sched_dt+8us"
+    },
+    {
+      "tau": 1e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "taumis_1us"
+    },
+    {
+      "tau": 2.4999999999999998e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "taumis_2.5us"
+    },
+    {
+      "tau": 9.999999999999999e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "taumis_10us"
+    },
+    {
+      "tau": 1.9999999999999998e-05,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "taumis_20us"
+    },
+    {
+      "tau": 2e-07,
+      "tau_rx": 2e-07,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "tau0.2us"
+    },
+    {
+      "tau": 0.00019999999999999998,
+      "tau_rx": 0.00019999999999999998,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "default",
+      "name": "tau200us"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.05,
+      "geo": "default",
+      "name": "coupling_k0.05"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.1,
+      "geo": "default",
+      "name": "coupling_k0.1"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.2,
+      "geo": "default",
+      "name": "coupling_k0.2"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "geo_near",
+      "name": "geo_near"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "geo_far",
+      "name": "geo_far"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "geo_normal",
+      "name": "geo_normal"
+    },
+    {
+      "tau": 5e-06,
+      "tau_rx": 5e-06,
+      "dt_rx": 0.0,
+      "kappa": 0.0,
+      "geo": "geo_direct10dB",
+      "name": "geo_direct10dB"
+    }
+  ],
+  "selected": {
+    "rls": "rls_l0.3",
+    "kalman": "kalman_q0.01"
+  },
+  "calibration": {
+    "conventional": 38.50282744194542,
+    "genie": 2.3959604915782604,
+    "kalman_q0.0001": 24.2041973975683,
+    "kalman_q0.001": 16.848012249876486,
+    "kalman_q0.01": 16.40045812777905,
+    "kalman_q0.1": 17.38107192621165,
+    "lut_step": 21.199413233048393,
+    "lut_temporal": 13.39607292670642,
+    "lut_temporal+pilot": 6.8764446788102696,
+    "pilot_interp": 8.15788410763337,
+    "rls_l0.3": 20.740266321727578,
+    "rls_l0.5": 25.69205402590982,
+    "rls_l0.7": 31.31940677259947,
+    "rls_l0.9": 36.347569370508594
+  },
+  "summary": [
+    {
+      "condition": "nominal",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.3892657478651773,
+      "EVM_during_ci95": [
+        2.3717031766537593,
+        2.407975701731984
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "nominal",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.6782088646372,
+      "EVM_during_ci95": [
+        38.30844682096992,
+        39.05687278688755
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "nominal",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 14.007598849533718,
+      "EVM_during_ci95": [
+        13.047607176860074,
+        14.97065259079789
+      ],
+      "pkt_err_trans": 105,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.35,
+      "PER_trans_ci95": [
+        0.2982310964752725,
+        0.4055619325240481
+      ]
+    },
+    {
+      "condition": "nominal",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 22.00608690549185,
+      "EVM_during_ci95": [
+        21.418016081466433,
+        22.60897033927653
+      ],
+      "pkt_err_trans": 180,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.6,
+      "PER_trans_ci95": [
+        0.5436355502609683,
+        0.6538357637394846
+      ]
+    },
+    {
+      "condition": "nominal",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.263251826980428,
+      "EVM_during_ci95": [
+        7.920898003550063,
+        8.611319909859766
+      ],
+      "pkt_err_trans": 39,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.13,
+      "PER_trans_ci95": [
+        0.09657483743516235,
+        0.17278130076316203
+      ]
+    },
+    {
+      "condition": "nominal",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 20.90194348253557,
+      "EVM_during_ci95": [
+        20.256387481196256,
+        21.55249647288293
+      ],
+      "pkt_err_trans": 269,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.8966666666666666,
+      "PER_trans_ci95": [
+        0.8570590047878968,
+        0.9262438740805661
+      ]
+    },
+    {
+      "condition": "nominal",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 16.491072100766274,
+      "EVM_during_ci95": [
+        15.691557270229426,
+        17.331847437557524
+      ],
+      "pkt_err_trans": 112,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.37333333333333335,
+      "PER_trans_ci95": [
+        0.32052375567605285,
+        0.4293459132567069
+      ]
+    },
+    {
+      "condition": "nominal",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 6.76628360435332,
+      "EVM_during_ci95": [
+        6.496900734721549,
+        7.071359969668392
+      ],
+      "pkt_err_trans": 21,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.07,
+      "PER_trans_ci95": [
+        0.04623659396060609,
+        0.10463675583744661
+      ]
+    },
+    {
+      "condition": "sched_dt-8us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.3892657478651773,
+      "EVM_during_ci95": [
+        2.3717031766537593,
+        2.407975701731984
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "sched_dt-8us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.6782088646372,
+      "EVM_during_ci95": [
+        38.30844682096992,
+        39.05687278688755
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "sched_dt-8us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 20.301179254711048,
+      "EVM_during_ci95": [
+        19.688071257267726,
+        20.94456050221713
+      ],
+      "pkt_err_trans": 166,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.5533333333333333,
+      "PER_trans_ci95": [
+        0.4967541991380484,
+        0.6085638349955265
+      ]
+    },
+    {
+      "condition": "sched_dt-8us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 22.00608690549185,
+      "EVM_during_ci95": [
+        21.418016081466433,
+        22.60897033927653
+      ],
+      "pkt_err_trans": 286,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.9533333333333334,
+      "PER_trans_ci95": [
+        0.9232019646862172,
+        0.9720013254491692
+      ]
+    },
+    {
+      "condition": "sched_dt-8us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.263251826980428,
+      "EVM_during_ci95": [
+        7.920898003550063,
+        8.611319909859766
+      ],
+      "pkt_err_trans": 39,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.13,
+      "PER_trans_ci95": [
+        0.09657483743516235,
+        0.17278130076316203
+      ]
+    },
+    {
+      "condition": "sched_dt-8us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 20.90194348253557,
+      "EVM_during_ci95": [
+        20.256387481196256,
+        21.55249647288293
+      ],
+      "pkt_err_trans": 269,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.8966666666666666,
+      "PER_trans_ci95": [
+        0.8570590047878968,
+        0.9262438740805661
+      ]
+    },
+    {
+      "condition": "sched_dt-8us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 16.491072100766274,
+      "EVM_during_ci95": [
+        15.691557270229426,
+        17.331847437557524
+      ],
+      "pkt_err_trans": 112,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.37333333333333335,
+      "PER_trans_ci95": [
+        0.32052375567605285,
+        0.4293459132567069
+      ]
+    },
+    {
+      "condition": "sched_dt-8us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 7.455911732735228,
+      "EVM_during_ci95": [
+        7.161862682923109,
+        7.775907838407161
+      ],
+      "pkt_err_trans": 22,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.07333333333333333,
+      "PER_trans_ci95": [
+        0.048923631132474436,
+        0.10853209579892667
+      ]
+    },
+    {
+      "condition": "sched_dt-2us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.3892657478651773,
+      "EVM_during_ci95": [
+        2.3717031766537593,
+        2.407975701731984
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "sched_dt-2us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.6782088646372,
+      "EVM_during_ci95": [
+        38.30844682096992,
+        39.05687278688755
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "sched_dt-2us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 14.32689247548689,
+      "EVM_during_ci95": [
+        13.421442184201783,
+        15.240573870240171
+      ],
+      "pkt_err_trans": 104,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.3466666666666667,
+      "PER_trans_ci95": [
+        0.29505763866563084,
+        0.40215301320034147
+      ]
+    },
+    {
+      "condition": "sched_dt-2us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 22.00608690549185,
+      "EVM_during_ci95": [
+        21.418016081466433,
+        22.60897033927653
+      ],
+      "pkt_err_trans": 278,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.9266666666666666,
+      "PER_trans_ci95": [
+        0.8914679042010732,
+        0.9510763688675256
+      ]
+    },
+    {
+      "condition": "sched_dt-2us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.263251826980428,
+      "EVM_during_ci95": [
+        7.920898003550063,
+        8.611319909859766
+      ],
+      "pkt_err_trans": 39,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.13,
+      "PER_trans_ci95": [
+        0.09657483743516235,
+        0.17278130076316203
+      ]
+    },
+    {
+      "condition": "sched_dt-2us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 20.90194348253557,
+      "EVM_during_ci95": [
+        20.256387481196256,
+        21.55249647288293
+      ],
+      "pkt_err_trans": 269,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.8966666666666666,
+      "PER_trans_ci95": [
+        0.8570590047878968,
+        0.9262438740805661
+      ]
+    },
+    {
+      "condition": "sched_dt-2us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 16.491072100766274,
+      "EVM_during_ci95": [
+        15.691557270229426,
+        17.331847437557524
+      ],
+      "pkt_err_trans": 112,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.37333333333333335,
+      "PER_trans_ci95": [
+        0.32052375567605285,
+        0.4293459132567069
+      ]
+    },
+    {
+      "condition": "sched_dt-2us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 6.923250605326339,
+      "EVM_during_ci95": [
+        6.649195828403586,
+        7.234211451654125
+      ],
+      "pkt_err_trans": 21,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.07,
+      "PER_trans_ci95": [
+        0.04623659396060609,
+        0.10463675583744661
+      ]
+    },
+    {
+      "condition": "sched_dt+2us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.3892657478651773,
+      "EVM_during_ci95": [
+        2.3717031766537593,
+        2.407975701731984
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "sched_dt+2us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.6782088646372,
+      "EVM_during_ci95": [
+        38.30844682096992,
+        39.05687278688755
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "sched_dt+2us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 16.732527578952826,
+      "EVM_during_ci95": [
+        15.894124728514827,
+        17.579874218513694
+      ],
+      "pkt_err_trans": 117,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.39,
+      "PER_trans_ci95": [
+        0.3365290761052125,
+        0.44625247849428934
+      ]
+    },
+    {
+      "condition": "sched_dt+2us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 22.00608690549185,
+      "EVM_during_ci95": [
+        21.418016081466433,
+        22.60897033927653
+      ],
+      "pkt_err_trans": 180,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.6,
+      "PER_trans_ci95": [
+        0.5436355502609683,
+        0.6538357637394846
+      ]
+    },
+    {
+      "condition": "sched_dt+2us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.263251826980428,
+      "EVM_during_ci95": [
+        7.920898003550063,
+        8.611319909859766
+      ],
+      "pkt_err_trans": 39,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.13,
+      "PER_trans_ci95": [
+        0.09657483743516235,
+        0.17278130076316203
+      ]
+    },
+    {
+      "condition": "sched_dt+2us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 20.90194348253557,
+      "EVM_during_ci95": [
+        20.256387481196256,
+        21.55249647288293
+      ],
+      "pkt_err_trans": 269,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.8966666666666666,
+      "PER_trans_ci95": [
+        0.8570590047878968,
+        0.9262438740805661
+      ]
+    },
+    {
+      "condition": "sched_dt+2us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 16.491072100766274,
+      "EVM_during_ci95": [
+        15.691557270229426,
+        17.331847437557524
+      ],
+      "pkt_err_trans": 112,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.37333333333333335,
+      "PER_trans_ci95": [
+        0.32052375567605285,
+        0.4293459132567069
+      ]
+    },
+    {
+      "condition": "sched_dt+2us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 6.720562071557128,
+      "EVM_during_ci95": [
+        6.45467824860436,
+        7.015215600702882
+      ],
+      "pkt_err_trans": 21,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.07,
+      "PER_trans_ci95": [
+        0.04623659396060609,
+        0.10463675583744661
+      ]
+    },
+    {
+      "condition": "sched_dt+8us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.3892657478651773,
+      "EVM_during_ci95": [
+        2.3717031766537593,
+        2.407975701731984
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "sched_dt+8us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.6782088646372,
+      "EVM_during_ci95": [
+        38.30844682096992,
+        39.05687278688755
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "sched_dt+8us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 25.282032444533527,
+      "EVM_during_ci95": [
+        24.75857232348767,
+        25.81423574010931
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "sched_dt+8us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 19.994935838326782,
+      "EVM_during_ci95": [
+        19.308578915726585,
+        20.705420793913255
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "sched_dt+8us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.263251826980428,
+      "EVM_during_ci95": [
+        7.920898003550063,
+        8.611319909859766
+      ],
+      "pkt_err_trans": 39,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.13,
+      "PER_trans_ci95": [
+        0.09657483743516235,
+        0.17278130076316203
+      ]
+    },
+    {
+      "condition": "sched_dt+8us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 20.90194348253557,
+      "EVM_during_ci95": [
+        20.256387481196256,
+        21.55249647288293
+      ],
+      "pkt_err_trans": 269,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.8966666666666666,
+      "PER_trans_ci95": [
+        0.8570590047878968,
+        0.9262438740805661
+      ]
+    },
+    {
+      "condition": "sched_dt+8us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 16.491072100766274,
+      "EVM_during_ci95": [
+        15.691557270229426,
+        17.331847437557524
+      ],
+      "pkt_err_trans": 112,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.37333333333333335,
+      "PER_trans_ci95": [
+        0.32052375567605285,
+        0.4293459132567069
+      ]
+    },
+    {
+      "condition": "sched_dt+8us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 7.02965133408417,
+      "EVM_during_ci95": [
+        6.770858216841164,
+        7.314179052332873
+      ],
+      "pkt_err_trans": 27,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.09,
+      "PER_trans_ci95": [
+        0.06258980739496589,
+        0.12777780520317736
+      ]
+    },
+    {
+      "condition": "taumis_1us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.387252964093277,
+      "EVM_during_ci95": [
+        2.3595336769609667,
+        2.415310794795356
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "taumis_1us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 41.486170564560744,
+      "EVM_during_ci95": [
+        41.059753606304085,
+        41.93799177152054
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "taumis_1us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 33.7538031553612,
+      "EVM_during_ci95": [
+        33.32091944644686,
+        34.20516129448248
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "taumis_1us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 13.01676847505509,
+      "EVM_during_ci95": [
+        11.944628005394314,
+        14.108286194443252
+      ],
+      "pkt_err_trans": 115,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.38333333333333336,
+      "PER_trans_ci95": [
+        0.33011889302772734,
+        0.43949790730507765
+      ]
+    },
+    {
+      "condition": "taumis_1us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.611222567745347,
+      "EVM_during_ci95": [
+        8.245157978635808,
+        8.972202019360989
+      ],
+      "pkt_err_trans": 53,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.17666666666666667,
+      "PER_trans_ci95": [
+        0.13767606902581717,
+        0.2238333490393852
+      ]
+    },
+    {
+      "condition": "taumis_1us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 41.45402278457107,
+      "EVM_during_ci95": [
+        41.0219923863516,
+        41.90983987984912
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "taumis_1us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 41.797243709703245,
+      "EVM_during_ci95": [
+        41.370500198106896,
+        42.24035094484573
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "taumis_1us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 7.720639844859194,
+      "EVM_during_ci95": [
+        7.413662220624519,
+        8.026548394366776
+      ],
+      "pkt_err_trans": 31,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.10333333333333333,
+      "PER_trans_ci95": [
+        0.07375612591943384,
+        0.14294099521210313
+      ]
+    },
+    {
+      "condition": "taumis_2.5us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.380663812495647,
+      "EVM_during_ci95": [
+        2.361084557726341,
+        2.401127411786879
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "taumis_2.5us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.73670778420911,
+      "EVM_during_ci95": [
+        38.35828374223504,
+        39.11913309027227
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "taumis_2.5us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 19.944757119752104,
+      "EVM_during_ci95": [
+        19.262009291109564,
+        20.658182564028188
+      ],
+      "pkt_err_trans": 170,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.5666666666666667,
+      "PER_trans_ci95": [
+        0.5100978801359048,
+        0.6215496625310637
+      ]
+    },
+    {
+      "condition": "taumis_2.5us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 19.572867701640007,
+      "EVM_during_ci95": [
+        18.952026669209808,
+        20.235414653141326
+      ],
+      "pkt_err_trans": 125,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.4166666666666667,
+      "PER_trans_ci95": [
+        0.36227512359534986,
+        0.4731654480709394
+      ]
+    },
+    {
+      "condition": "taumis_2.5us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.24299861068479,
+      "EVM_during_ci95": [
+        7.906814345999326,
+        8.5813535565395
+      ],
+      "pkt_err_trans": 52,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.17333333333333334,
+      "PER_trans_ci95": [
+        0.13469996727082598,
+        0.22022707366102798
+      ]
+    },
+    {
+      "condition": "taumis_2.5us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 30.34036879874099,
+      "EVM_during_ci95": [
+        29.82926966723539,
+        30.87585147832318
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "taumis_2.5us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 38.31059020496405,
+      "EVM_during_ci95": [
+        37.014197799372276,
+        39.64742180493267
+      ],
+      "pkt_err_trans": 288,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.96,
+      "PER_trans_ci95": [
+        0.9313951365400219,
+        0.9769729078620613
+      ]
+    },
+    {
+      "condition": "taumis_2.5us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 6.641091797229446,
+      "EVM_during_ci95": [
+        6.388275404381917,
+        6.919271377016123
+      ],
+      "pkt_err_trans": 24,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.08,
+      "PER_trans_ci95": [
+        0.05434646978454494,
+        0.11627401141355304
+      ]
+    },
+    {
+      "condition": "taumis_10us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.388828406734419,
+      "EVM_during_ci95": [
+        2.3722298630568557,
+        2.40604942921869
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 600,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.006361933328210577
+      ]
+    },
+    {
+      "condition": "taumis_10us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 23.58657087983963,
+      "EVM_during_ci95": [
+        23.357799137468643,
+        23.819834735156288
+      ],
+      "pkt_err_trans": 301,
+      "pkt_n_trans": 600,
+      "PER_trans": 0.5016666666666667,
+      "PER_trans_ci95": [
+        0.4617754193618414,
+        0.5415367075270646
+      ]
+    },
+    {
+      "condition": "taumis_10us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 9.9034534194954,
+      "EVM_during_ci95": [
+        9.465469239285788,
+        10.369295724606394
+      ],
+      "pkt_err_trans": 81,
+      "pkt_n_trans": 600,
+      "PER_trans": 0.135,
+      "PER_trans_ci95": [
+        0.10996690617511537,
+        0.1646773051544784
+      ]
+    },
+    {
+      "condition": "taumis_10us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 19.39174274942438,
+      "EVM_during_ci95": [
+        18.903530117987398,
+        19.907342607358512
+      ],
+      "pkt_err_trans": 245,
+      "pkt_n_trans": 600,
+      "PER_trans": 0.4083333333333333,
+      "PER_trans_ci95": [
+        0.3697072576199608,
+        0.44812576349021116
+      ]
+    },
+    {
+      "condition": "taumis_10us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 5.912213148136457,
+      "EVM_during_ci95": [
+        5.742362112512727,
+        6.090216555388366
+      ],
+      "pkt_err_trans": 27,
+      "pkt_n_trans": 600,
+      "PER_trans": 0.045,
+      "PER_trans_ci95": [
+        0.031108278765424553,
+        0.06468108056324709
+      ]
+    },
+    {
+      "condition": "taumis_10us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 10.381501180289908,
+      "EVM_during_ci95": [
+        10.204862638336401,
+        10.569349871702052
+      ],
+      "pkt_err_trans": 53,
+      "pkt_n_trans": 600,
+      "PER_trans": 0.08833333333333333,
+      "PER_trans_ci95": [
+        0.0681666063923606,
+        0.11373805204786613
+      ]
+    },
+    {
+      "condition": "taumis_10us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 10.042196512153255,
+      "EVM_during_ci95": [
+        9.72998519552618,
+        10.385611563278147
+      ],
+      "pkt_err_trans": 75,
+      "pkt_n_trans": 600,
+      "PER_trans": 0.125,
+      "PER_trans_ci95": [
+        0.10089934847090012,
+        0.15387210152525785
+      ]
+    },
+    {
+      "condition": "taumis_10us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 5.632741320153738,
+      "EVM_during_ci95": [
+        5.467227764260905,
+        5.811375314942205
+      ],
+      "pkt_err_trans": 16,
+      "pkt_n_trans": 600,
+      "PER_trans": 0.02666666666666667,
+      "PER_trans_ci95": [
+        0.016479666253101218,
+        0.04287629729760481
+      ]
+    },
+    {
+      "condition": "taumis_20us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.391774703383569,
+      "EVM_during_ci95": [
+        2.3752639898896235,
+        2.4080777741120407
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 900,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        4.336808689942018e-19,
+        0.004250302265352689
+      ]
+    },
+    {
+      "condition": "taumis_20us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 13.876507550817445,
+      "EVM_during_ci95": [
+        13.710978277702859,
+        14.044618281860066
+      ],
+      "pkt_err_trans": 339,
+      "pkt_n_trans": 900,
+      "PER_trans": 0.37666666666666665,
+      "PER_trans_ci95": [
+        0.34559659049589,
+        0.40878515072956356
+      ]
+    },
+    {
+      "condition": "taumis_20us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 13.473756709716566,
+      "EVM_during_ci95": [
+        13.157660253285687,
+        13.795810549880112
+      ],
+      "pkt_err_trans": 102,
+      "pkt_n_trans": 900,
+      "PER_trans": 0.11333333333333333,
+      "PER_trans_ci95": [
+        0.09424494617401535,
+        0.13570862091119068
+      ]
+    },
+    {
+      "condition": "taumis_20us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 18.948812457705944,
+      "EVM_during_ci95": [
+        18.371466561173722,
+        19.54399417518141
+      ],
+      "pkt_err_trans": 275,
+      "pkt_n_trans": 900,
+      "PER_trans": 0.3055555555555556,
+      "PER_trans_ci95": [
+        0.27633935976866286,
+        0.3364246466678632
+      ]
+    },
+    {
+      "condition": "taumis_20us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 4.809440256898576,
+      "EVM_during_ci95": [
+        4.709954316811843,
+        4.914051305910379
+      ],
+      "pkt_err_trans": 4,
+      "pkt_n_trans": 900,
+      "PER_trans": 0.0044444444444444444,
+      "PER_trans_ci95": [
+        0.0017296462617041788,
+        0.011371764427956486
+      ]
+    },
+    {
+      "condition": "taumis_20us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 5.932259288904975,
+      "EVM_during_ci95": [
+        5.862992492776478,
+        6.002414082666399
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 900,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        4.336808689942018e-19,
+        0.004250302265352689
+      ]
+    },
+    {
+      "condition": "taumis_20us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 8.516243614781486,
+      "EVM_during_ci95": [
+        8.20246557483927,
+        8.863005106639813
+      ],
+      "pkt_err_trans": 68,
+      "pkt_n_trans": 900,
+      "PER_trans": 0.07555555555555556,
+      "PER_trans_ci95": [
+        0.06003545737898666,
+        0.09468368809960159
+      ]
+    },
+    {
+      "condition": "taumis_20us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 5.278511422244486,
+      "EVM_during_ci95": [
+        5.155323907428746,
+        5.411700330757181
+      ],
+      "pkt_err_trans": 12,
+      "pkt_n_trans": 900,
+      "PER_trans": 0.013333333333333334,
+      "PER_trans_ci95": [
+        0.007643353941758983,
+        0.02316027359651764
+      ]
+    },
+    {
+      "condition": "tau0.2us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.4337058985249134,
+      "EVM_during_ci95": [
+        2.4025382680055594,
+        2.4658583928337108
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "tau0.2us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 44.77051028398734,
+      "EVM_during_ci95": [
+        44.310322832717326,
+        45.24418704936574
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "tau0.2us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 16.496125020400573,
+      "EVM_during_ci95": [
+        15.359898979147621,
+        17.633239872000505
+      ],
+      "pkt_err_trans": 117,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.39,
+      "PER_trans_ci95": [
+        0.3365290761052125,
+        0.44625247849428934
+      ]
+    },
+    {
+      "condition": "tau0.2us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 16.496125020400573,
+      "EVM_during_ci95": [
+        15.359898979147621,
+        17.633239872000505
+      ],
+      "pkt_err_trans": 117,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.39,
+      "PER_trans_ci95": [
+        0.3365290761052125,
+        0.44625247849428934
+      ]
+    },
+    {
+      "condition": "tau0.2us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 9.633243917491352,
+      "EVM_during_ci95": [
+        9.193363233802453,
+        10.06423085396569
+      ],
+      "pkt_err_trans": 55,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.18333333333333332,
+      "PER_trans_ci95": [
+        0.14364461001138987,
+        0.23102956232050934
+      ]
+    },
+    {
+      "condition": "tau0.2us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 44.741377074215734,
+      "EVM_during_ci95": [
+        44.278196665696434,
+        45.21292799662646
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "tau0.2us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 45.04934399503088,
+      "EVM_during_ci95": [
+        44.58874702634384,
+        45.51788857855935
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "tau0.2us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 7.695924814622379,
+      "EVM_during_ci95": [
+        7.324849339485587,
+        8.085064336905305
+      ],
+      "pkt_err_trans": 26,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.08666666666666667,
+      "PER_trans_ci95": [
+        0.05982848995477098,
+        0.12395674551002385
+      ]
+    },
+    {
+      "condition": "tau200us",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.391547557774419,
+      "EVM_during_ci95": [
+        2.375287666457004,
+        2.407719351063191
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 7800,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.0004922703710439227
+      ]
+    },
+    {
+      "condition": "tau200us",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 3.9236140124513303,
+      "EVM_during_ci95": [
+        3.8828156200244845,
+        3.9652065431057473
+      ],
+      "pkt_err_trans": 2,
+      "pkt_n_trans": 7800,
+      "PER_trans": 0.0002564102564102564,
+      "PER_trans_ci95": [
+        7.031828529309507e-05,
+        0.0009345201522272153
+      ]
+    },
+    {
+      "condition": "tau200us",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 3.479189514940989,
+      "EVM_during_ci95": [
+        3.4390139427152406,
+        3.5183144133845246
+      ],
+      "pkt_err_trans": 2,
+      "pkt_n_trans": 7800,
+      "PER_trans": 0.0002564102564102564,
+      "PER_trans_ci95": [
+        7.031828529309507e-05,
+        0.0009345201522272153
+      ]
+    },
+    {
+      "condition": "tau200us",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 9.692693379124597,
+      "EVM_during_ci95": [
+        9.381735933590289,
+        10.002255254485428
+      ],
+      "pkt_err_trans": 245,
+      "pkt_n_trans": 7800,
+      "PER_trans": 0.03141025641025641,
+      "PER_trans_ci95": [
+        0.02776409130333257,
+        0.03551776721106885
+      ]
+    },
+    {
+      "condition": "tau200us",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 4.2458536583878566,
+      "EVM_during_ci95": [
+        4.1863304425088765,
+        4.30673007656737
+      ],
+      "pkt_err_trans": 3,
+      "pkt_n_trans": 7800,
+      "PER_trans": 0.0003846153846153846,
+      "PER_trans_ci95": [
+        0.00013080999872147896,
+        0.0011303124720370254
+      ]
+    },
+    {
+      "condition": "tau200us",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 2.8530357907050448,
+      "EVM_during_ci95": [
+        2.8292489078451615,
+        2.877697566195751
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 7800,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.0004922703710439227
+      ]
+    },
+    {
+      "condition": "tau200us",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 9.822497908329188,
+      "EVM_during_ci95": [
+        9.250930802025115,
+        10.432951714738303
+      ],
+      "pkt_err_trans": 1246,
+      "pkt_n_trans": 7800,
+      "PER_trans": 0.15974358974358974,
+      "PER_trans_ci95": [
+        0.15178069249192835,
+        0.1680414832939051
+      ]
+    },
+    {
+      "condition": "tau200us",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 4.259321857343552,
+      "EVM_during_ci95": [
+        4.199634234024402,
+        4.320606320022557
+      ],
+      "pkt_err_trans": 3,
+      "pkt_n_trans": 7800,
+      "PER_trans": 0.0003846153846153846,
+      "PER_trans_ci95": [
+        0.00013080999872147896,
+        0.0011303124720370254
+      ]
+    },
+    {
+      "condition": "coupling_k0.05",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.389397298929883,
+      "EVM_during_ci95": [
+        2.3719341655260915,
+        2.40817375372849
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "coupling_k0.05",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.602734655078024,
+      "EVM_during_ci95": [
+        38.23296938937914,
+        38.98022464693273
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "coupling_k0.05",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 13.87350302899864,
+      "EVM_during_ci95": [
+        12.914197214437957,
+        14.835865794417009
+      ],
+      "pkt_err_trans": 103,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.3433333333333333,
+      "PER_trans_ci95": [
+        0.291887036388584,
+        0.3987412383440398
+      ]
+    },
+    {
+      "condition": "coupling_k0.05",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 22.033245539832777,
+      "EVM_during_ci95": [
+        21.45496834454369,
+        22.636246873780582
+      ],
+      "pkt_err_trans": 180,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.6,
+      "PER_trans_ci95": [
+        0.5436355502609683,
+        0.6538357637394846
+      ]
+    },
+    {
+      "condition": "coupling_k0.05",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.243508656813473,
+      "EVM_during_ci95": [
+        7.902822777333606,
+        8.589702208925539
+      ],
+      "pkt_err_trans": 40,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.13333333333333333,
+      "PER_trans_ci95": [
+        0.09946587636064691,
+        0.17647263897102589
+      ]
+    },
+    {
+      "condition": "coupling_k0.05",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 20.757168766861255,
+      "EVM_during_ci95": [
+        20.121016326198465,
+        21.39416042978612
+      ],
+      "pkt_err_trans": 269,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.8966666666666666,
+      "PER_trans_ci95": [
+        0.8570590047878968,
+        0.9262438740805661
+      ]
+    },
+    {
+      "condition": "coupling_k0.05",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 16.3336742723778,
+      "EVM_during_ci95": [
+        15.555518784733305,
+        17.14016125877351
+      ],
+      "pkt_err_trans": 109,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.36333333333333334,
+      "PER_trans_ci95": [
+        0.31095311702886,
+        0.41916942050385436
+      ]
+    },
+    {
+      "condition": "coupling_k0.05",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 6.760414774947836,
+      "EVM_during_ci95": [
+        6.49178411531611,
+        7.0649103045086905
+      ],
+      "pkt_err_trans": 21,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.07,
+      "PER_trans_ci95": [
+        0.04623659396060609,
+        0.10463675583744661
+      ]
+    },
+    {
+      "condition": "coupling_k0.1",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.389487422728619,
+      "EVM_during_ci95": [
+        2.3718933501870327,
+        2.4081448903939933
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "coupling_k0.1",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.52909616837837,
+      "EVM_during_ci95": [
+        38.15939265351963,
+        38.9053537221925
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "coupling_k0.1",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 13.755106577879772,
+      "EVM_during_ci95": [
+        12.78435895375558,
+        14.717706709613296
+      ],
+      "pkt_err_trans": 102,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.34,
+      "PER_trans_ci95": [
+        0.2887193090239354,
+        0.3953265885753401
+      ]
+    },
+    {
+      "condition": "coupling_k0.1",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 22.06193135915141,
+      "EVM_during_ci95": [
+        21.484263343291776,
+        22.660093367105503
+      ],
+      "pkt_err_trans": 182,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.6066666666666667,
+      "PER_trans_ci95": [
+        0.5503742249074199,
+        0.6602618433597298
+      ]
+    },
+    {
+      "condition": "coupling_k0.1",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.22432496393956,
+      "EVM_during_ci95": [
+        7.885857312821767,
+        8.568878384204837
+      ],
+      "pkt_err_trans": 40,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.13333333333333333,
+      "PER_trans_ci95": [
+        0.09946587636064691,
+        0.17647263897102589
+      ]
+    },
+    {
+      "condition": "coupling_k0.1",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 20.633677820060704,
+      "EVM_during_ci95": [
+        20.008205380827768,
+        21.271740575628257
+      ],
+      "pkt_err_trans": 269,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.8966666666666666,
+      "PER_trans_ci95": [
+        0.8570590047878968,
+        0.9262438740805661
+      ]
+    },
+    {
+      "condition": "coupling_k0.1",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 16.277497265327032,
+      "EVM_during_ci95": [
+        15.474831291562266,
+        17.092299162809752
+      ],
+      "pkt_err_trans": 107,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.3566666666666667,
+      "PER_trans_ci95": [
+        0.3045865042894623,
+        0.41237127897655523
+      ]
+    },
+    {
+      "condition": "coupling_k0.1",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 6.756340447189764,
+      "EVM_during_ci95": [
+        6.4890185283690025,
+        7.0622812351095465
+      ],
+      "pkt_err_trans": 22,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.07333333333333333,
+      "PER_trans_ci95": [
+        0.048923631132474436,
+        0.10853209579892667
+      ]
+    },
+    {
+      "condition": "coupling_k0.2",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.389541143981474,
+      "EVM_during_ci95": [
+        2.371993735115875,
+        2.408136545780148
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "coupling_k0.2",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 38.387666846653616,
+      "EVM_during_ci95": [
+        38.01984778956328,
+        38.76511902036766
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "coupling_k0.2",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 13.565963502250234,
+      "EVM_during_ci95": [
+        12.599112346700416,
+        14.549989740825984
+      ],
+      "pkt_err_trans": 105,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.35,
+      "PER_trans_ci95": [
+        0.2982310964752725,
+        0.4055619325240481
+      ]
+    },
+    {
+      "condition": "coupling_k0.2",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 22.121805578002792,
+      "EVM_during_ci95": [
+        21.5423294681522,
+        22.727299552563643
+      ],
+      "pkt_err_trans": 188,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.6266666666666667,
+      "PER_trans_ci95": [
+        0.5706540867432932,
+        0.6794762443239473
+      ]
+    },
+    {
+      "condition": "coupling_k0.2",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 8.18770037871683,
+      "EVM_during_ci95": [
+        7.851657101066748,
+        8.528351843858438
+      ],
+      "pkt_err_trans": 39,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.13,
+      "PER_trans_ci95": [
+        0.09657483743516235,
+        0.17278130076316203
+      ]
+    },
+    {
+      "condition": "coupling_k0.2",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 20.388360219972668,
+      "EVM_during_ci95": [
+        19.781809922340496,
+        21.00547001962923
+      ],
+      "pkt_err_trans": 266,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.8866666666666667,
+      "PER_trans_ci95": [
+        0.8457997619361538,
+        0.917755985532264
+      ]
+    },
+    {
+      "condition": "coupling_k0.2",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 16.07436231301692,
+      "EVM_during_ci95": [
+        15.279892247609752,
+        16.86738402744812
+      ],
+      "pkt_err_trans": 105,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.35,
+      "PER_trans_ci95": [
+        0.2982310964752725,
+        0.4055619325240481
+      ]
+    },
+    {
+      "condition": "coupling_k0.2",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 6.753703320139305,
+      "EVM_during_ci95": [
+        6.486055665780283,
+        7.05384444737435
+      ],
+      "pkt_err_trans": 20,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.06666666666666667,
+      "PER_trans_ci95": [
+        0.04356717679698387,
+        0.10072379586772039
+      ]
+    },
+    {
+      "condition": "geo_near",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.1378525413568066,
+      "EVM_during_ci95": [
+        2.1293685929252897,
+        2.1466040217334004
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "geo_near",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 34.129292457897805,
+      "EVM_during_ci95": [
+        33.7960037265571,
+        34.46348807664375
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "geo_near",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 10.74059041481688,
+      "EVM_during_ci95": [
+        9.86629347817048,
+        11.644313775347001
+      ],
+      "pkt_err_trans": 64,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.21333333333333335,
+      "PER_trans_ci95": [
+        0.1707518836854917,
+        0.26316368284654346
+      ]
+    },
+    {
+      "condition": "geo_near",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 19.836339524953765,
+      "EVM_during_ci95": [
+        19.355161964080335,
+        20.32051287864188
+      ],
+      "pkt_err_trans": 122,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.4066666666666667,
+      "PER_trans_ci95": [
+        0.3526007999029206,
+        0.4630926403633234
+      ]
+    },
+    {
+      "condition": "geo_near",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 6.94445919611256,
+      "EVM_during_ci95": [
+        6.72056822395874,
+        7.189973958432589
+      ],
+      "pkt_err_trans": 17,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.056666666666666664,
+      "PER_trans_ci95": [
+        0.03567717591318777,
+        0.08886666535147117
+      ]
+    },
+    {
+      "condition": "geo_near",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 15.465693139961173,
+      "EVM_during_ci95": [
+        15.12882582997639,
+        15.845150463928283
+      ],
+      "pkt_err_trans": 133,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.44333333333333336,
+      "PER_trans_ci95": [
+        0.388185929862749,
+        0.4999136588703277
+      ]
+    },
+    {
+      "condition": "geo_near",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 14.317897629440914,
+      "EVM_during_ci95": [
+        13.764204096761773,
+        14.902730532029892
+      ],
+      "pkt_err_trans": 80,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.26666666666666666,
+      "PER_trans_ci95": [
+        0.21980519258939787,
+        0.31942840807621214
+      ]
+    },
+    {
+      "condition": "geo_near",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 5.69254811161843,
+      "EVM_during_ci95": [
+        5.487432804872357,
+        5.882632287372657
+      ],
+      "pkt_err_trans": 8,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.02666666666666667,
+      "PER_trans_ci95": [
+        0.013572906766976815,
+        0.051729540297546284
+      ]
+    },
+    {
+      "condition": "geo_far",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 3.0776543144768986,
+      "EVM_during_ci95": [
+        3.0487430087555216,
+        3.1054874542595052
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "geo_far",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 33.804219401145495,
+      "EVM_during_ci95": [
+        33.51767718921526,
+        34.09115174683893
+      ],
+      "pkt_err_trans": 300,
+      "pkt_n_trans": 300,
+      "PER_trans": 1.0,
+      "PER_trans_ci95": [
+        0.9873565700022643,
+        0.9999999999999999
+      ]
+    },
+    {
+      "condition": "geo_far",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 12.005111026679911,
+      "EVM_during_ci95": [
+        11.224062297035974,
+        12.79517419675726
+      ],
+      "pkt_err_trans": 91,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.30333333333333334,
+      "PER_trans_ci95": [
+        0.25407027929306525,
+        0.35756946983937743
+      ]
+    },
+    {
+      "condition": "geo_far",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 17.53382597844423,
+      "EVM_during_ci95": [
+        17.0533407887146,
+        18.04381047145792
+      ],
+      "pkt_err_trans": 137,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.45666666666666667,
+      "PER_trans_ci95": [
+        0.40120190611211703,
+        0.5132271911543533
+      ]
+    },
+    {
+      "condition": "geo_far",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 7.683563540107564,
+      "EVM_during_ci95": [
+        7.470940295143489,
+        7.902820511068437
+      ],
+      "pkt_err_trans": 24,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.08,
+      "PER_trans_ci95": [
+        0.05434646978454494,
+        0.11627401141355304
+      ]
+    },
+    {
+      "condition": "geo_far",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 15.549362256352627,
+      "EVM_during_ci95": [
+        15.229637877318174,
+        15.881991272179013
+      ],
+      "pkt_err_trans": 179,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.5966666666666667,
+      "PER_trans_ci95": [
+        0.5402701497811767,
+        0.6506187870859278
+      ]
+    },
+    {
+      "condition": "geo_far",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 17.09608314550492,
+      "EVM_during_ci95": [
+        16.48909851767421,
+        17.70132070524036
+      ],
+      "pkt_err_trans": 171,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.57,
+      "PER_trans_ci95": [
+        0.5134401182890381,
+        0.6247898015112788
+      ]
+    },
+    {
+      "condition": "geo_far",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 7.19728845062811,
+      "EVM_during_ci95": [
+        7.01245159553081,
+        7.393486994585539
+      ],
+      "pkt_err_trans": 17,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.056666666666666664,
+      "PER_trans_ci95": [
+        0.03567717591318777,
+        0.08886666535147117
+      ]
+    },
+    {
+      "condition": "geo_normal",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.1710982051748555,
+      "EVM_during_ci95": [
+        2.162517515569751,
+        2.179559818980992
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "geo_normal",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 18.248632584345835,
+      "EVM_during_ci95": [
+        18.070874630319505,
+        18.423439364941753
+      ],
+      "pkt_err_trans": 186,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.62,
+      "PER_trans_ci95": [
+        0.5638833924466087,
+        0.6730821843539347
+      ]
+    },
+    {
+      "condition": "geo_normal",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 5.863355464808581,
+      "EVM_during_ci95": [
+        5.4698039052884395,
+        6.256979123807524
+      ],
+      "pkt_err_trans": 8,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.02666666666666667,
+      "PER_trans_ci95": [
+        0.013572906766976815,
+        0.051729540297546284
+      ]
+    },
+    {
+      "condition": "geo_normal",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 10.354903064197934,
+      "EVM_during_ci95": [
+        10.1443005801113,
+        10.564473433910152
+      ],
+      "pkt_err_trans": 9,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.03,
+      "PER_trans_ci95": [
+        0.015861673205964575,
+        0.05602315099190695
+      ]
+    },
+    {
+      "condition": "geo_normal",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 4.376756972048991,
+      "EVM_during_ci95": [
+        4.2954495554294505,
+        4.461215841171692
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "geo_normal",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 7.6742854778544185,
+      "EVM_during_ci95": [
+        7.599842181600385,
+        7.7465543267945804
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "geo_normal",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 8.902640251021786,
+      "EVM_during_ci95": [
+        8.767439240311552,
+        9.050825883371708
+      ],
+      "pkt_err_trans": 9,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.03,
+      "PER_trans_ci95": [
+        0.015861673205964575,
+        0.05602315099190695
+      ]
+    },
+    {
+      "condition": "geo_normal",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 4.151543856158413,
+      "EVM_during_ci95": [
+        4.0763167653394206,
+        4.227141443358415
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "geo_direct10dB",
+      "receiver": "genie",
+      "n_mc": 300,
+      "EVM_during": 2.137803072687925,
+      "EVM_during_ci95": [
+        2.129462498045336,
+        2.146320456483627
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "geo_direct10dB",
+      "receiver": "conventional",
+      "n_mc": 300,
+      "EVM_during": 19.842463639520567,
+      "EVM_during_ci95": [
+        19.649831011666446,
+        20.03846802403343
+      ],
+      "pkt_err_trans": 142,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.47333333333333333,
+      "PER_trans_ci95": [
+        0.41752799159808596,
+        0.5298129913351266
+      ]
+    },
+    {
+      "condition": "geo_direct10dB",
+      "receiver": "lut_temporal",
+      "n_mc": 300,
+      "EVM_during": 6.247051088195563,
+      "EVM_during_ci95": [
+        5.849097262196923,
+        6.653143765105472
+      ],
+      "pkt_err_trans": 4,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.013333333333333334,
+      "PER_trans_ci95": [
+        0.005196877684679467,
+        0.03377606084644991
+      ]
+    },
+    {
+      "condition": "geo_direct10dB",
+      "receiver": "lut_step",
+      "n_mc": 300,
+      "EVM_during": 9.124857420433475,
+      "EVM_during_ci95": [
+        8.875531527748977,
+        9.397660392021557
+      ],
+      "pkt_err_trans": 4,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.013333333333333334,
+      "PER_trans_ci95": [
+        0.005196877684679467,
+        0.03377606084644991
+      ]
+    },
+    {
+      "condition": "geo_direct10dB",
+      "receiver": "pilot_interp",
+      "n_mc": 300,
+      "EVM_during": 4.468176645826209,
+      "EVM_during_ci95": [
+        4.377025782110042,
+        4.563456224844375
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    },
+    {
+      "condition": "geo_direct10dB",
+      "receiver": "rls_l0.3",
+      "n_mc": 300,
+      "EVM_during": 7.997916912247017,
+      "EVM_during_ci95": [
+        7.914203405271865,
+        8.084445068464309
+      ],
+      "pkt_err_trans": 2,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.006666666666666667,
+      "PER_trans_ci95": [
+        0.0018301100329710784,
+        0.023978074231461442
+      ]
+    },
+    {
+      "condition": "geo_direct10dB",
+      "receiver": "kalman_q0.01",
+      "n_mc": 300,
+      "EVM_during": 8.036347677842668,
+      "EVM_during_ci95": [
+        7.951021610739896,
+        8.13111051720796
+      ],
+      "pkt_err_trans": 2,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.006666666666666667,
+      "PER_trans_ci95": [
+        0.0018301100329710784,
+        0.023978074231461442
+      ]
+    },
+    {
+      "condition": "geo_direct10dB",
+      "receiver": "lut_temporal+pilot",
+      "n_mc": 300,
+      "EVM_during": 4.156919191399382,
+      "EVM_during_ci95": [
+        4.079858875181788,
+        4.244158524177057
+      ],
+      "pkt_err_trans": 0,
+      "pkt_n_trans": 300,
+      "PER_trans": 0.0,
+      "PER_trans_ci95": [
+        0.0,
+        0.012643429997735661
+      ]
+    }
+  ],
+  "mcnemar": [
+    {
+      "condition": "nominal",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 7,
+      "b_only_errors": 25,
+      "p_exact": 0.0021024015732109547
+    },
+    {
+      "condition": "nominal",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 82,
+      "b_only_errors": 16,
+      "p_exact": 7.380354309112728e-12
+    },
+    {
+      "condition": "nominal",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 7,
+      "b_only_errors": 80,
+      "p_exact": 8.255809114227991e-17
+    },
+    {
+      "condition": "nominal",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 4,
+      "b_only_errors": 95,
+      "p_exact": 1.2388827013668045e-23
+    },
+    {
+      "condition": "sched_dt-8us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 7,
+      "b_only_errors": 24,
+      "p_exact": 0.003326892852783203
+    },
+    {
+      "condition": "sched_dt-8us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 130,
+      "b_only_errors": 3,
+      "p_exact": 7.203906926418999e-35
+    },
+    {
+      "condition": "sched_dt-8us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 7,
+      "b_only_errors": 80,
+      "p_exact": 8.255809114227991e-17
+    },
+    {
+      "condition": "sched_dt-8us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 4,
+      "b_only_errors": 94,
+      "p_exact": 2.378717289651507e-23
+    },
+    {
+      "condition": "sched_dt-2us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 7,
+      "b_only_errors": 25,
+      "p_exact": 0.0021024015732109547
+    },
+    {
+      "condition": "sched_dt-2us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 81,
+      "b_only_errors": 16,
+      "p_exact": 1.2385312683552131e-11
+    },
+    {
+      "condition": "sched_dt-2us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 7,
+      "b_only_errors": 80,
+      "p_exact": 8.255809114227991e-17
+    },
+    {
+      "condition": "sched_dt-2us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 4,
+      "b_only_errors": 95,
+      "p_exact": 1.2388827013668045e-23
+    },
+    {
+      "condition": "sched_dt+2us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 7,
+      "b_only_errors": 25,
+      "p_exact": 0.0021024015732109547
+    },
+    {
+      "condition": "sched_dt+2us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 90,
+      "b_only_errors": 12,
+      "p_exact": 6.125402762201369e-16
+    },
+    {
+      "condition": "sched_dt+2us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 7,
+      "b_only_errors": 80,
+      "p_exact": 8.255809114227991e-17
+    },
+    {
+      "condition": "sched_dt+2us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 4,
+      "b_only_errors": 95,
+      "p_exact": 1.2388827013668045e-23
+    },
+    {
+      "condition": "sched_dt+8us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 6,
+      "b_only_errors": 18,
+      "p_exact": 0.022655844688415527
+    },
+    {
+      "condition": "sched_dt+8us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 261,
+      "b_only_errors": 0,
+      "p_exact": 5.397605346934028e-79
+    },
+    {
+      "condition": "sched_dt+8us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 7,
+      "b_only_errors": 80,
+      "p_exact": 8.255809114227991e-17
+    },
+    {
+      "condition": "sched_dt+8us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 4,
+      "b_only_errors": 89,
+      "p_exact": 6.167247409177618e-22
+    },
+    {
+      "condition": "taumis_1us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 5,
+      "b_only_errors": 27,
+      "p_exact": 0.00011307420209050179
+    },
+    {
+      "condition": "taumis_1us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 247,
+      "b_only_errors": 0,
+      "p_exact": 8.843436600416711e-75
+    },
+    {
+      "condition": "taumis_1us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 247,
+      "p_exact": 8.843436600416711e-75
+    },
+    {
+      "condition": "taumis_1us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 269,
+      "p_exact": 2.1084395886461046e-81
+    },
+    {
+      "condition": "taumis_2.5us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 6,
+      "b_only_errors": 34,
+      "p_exact": 8.364584573428147e-06
+    },
+    {
+      "condition": "taumis_2.5us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 125,
+      "b_only_errors": 7,
+      "p_exact": 4.581478055141831e-29
+    },
+    {
+      "condition": "taumis_2.5us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 1,
+      "b_only_errors": 237,
+      "p_exact": 1.0821536499197921e-69
+    },
+    {
+      "condition": "taumis_2.5us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 264,
+      "p_exact": 6.747006683667535e-80
+    },
+    {
+      "condition": "taumis_10us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 8,
+      "b_only_errors": 19,
+      "p_exact": 0.052238985896110535
+    },
+    {
+      "condition": "taumis_10us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 71,
+      "b_only_errors": 17,
+      "p_exact": 5.1539546966008475e-09
+    },
+    {
+      "condition": "taumis_10us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 14,
+      "b_only_errors": 62,
+      "p_exact": 2.3236524454068507e-08
+    },
+    {
+      "condition": "taumis_10us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 10,
+      "b_only_errors": 69,
+      "p_exact": 5.544696639021875e-12
+    },
+    {
+      "condition": "taumis_20us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 8,
+      "b_only_errors": 0,
+      "p_exact": 0.0078125
+    },
+    {
+      "condition": "taumis_20us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 98,
+      "b_only_errors": 0,
+      "p_exact": 6.310887241768095e-30
+    },
+    {
+      "condition": "taumis_20us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 64,
+      "p_exact": 1.0842021724855044e-19
+    },
+    {
+      "condition": "taumis_20us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 7,
+      "b_only_errors": 63,
+      "p_exact": 2.2750760151658833e-12
+    },
+    {
+      "condition": "tau0.2us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 6,
+      "b_only_errors": 35,
+      "p_exact": 4.873598300036974e-06
+    },
+    {
+      "condition": "tau0.2us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 84,
+      "b_only_errors": 22,
+      "p_exact": 1.0168289347541834e-09
+    },
+    {
+      "condition": "tau0.2us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 245,
+      "p_exact": 3.5373746401666845e-74
+    },
+    {
+      "condition": "tau0.2us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 274,
+      "p_exact": 6.588873714519077e-83
+    },
+    {
+      "condition": "tau200us",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 0,
+      "b_only_errors": 0,
+      "p_exact": 1.0
+    },
+    {
+      "condition": "tau200us",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 0,
+      "b_only_errors": 1,
+      "p_exact": 1.0
+    },
+    {
+      "condition": "tau200us",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 1243,
+      "p_exact": 0.0
+    },
+    {
+      "condition": "tau200us",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 1243,
+      "p_exact": 0.0
+    },
+    {
+      "condition": "coupling_k0.05",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 6,
+      "b_only_errors": 25,
+      "p_exact": 0.0008779102936387062
+    },
+    {
+      "condition": "coupling_k0.05",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 81,
+      "b_only_errors": 18,
+      "p_exact": 1.0114972150081562e-10
+    },
+    {
+      "condition": "coupling_k0.05",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 8,
+      "b_only_errors": 77,
+      "p_exact": 2.7675726722352094e-15
+    },
+    {
+      "condition": "coupling_k0.05",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 4,
+      "b_only_errors": 92,
+      "p_exact": 8.758241741061071e-23
+    },
+    {
+      "condition": "coupling_k0.1",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 6,
+      "b_only_errors": 24,
+      "p_exact": 0.0014309063553810122
+    },
+    {
+      "condition": "coupling_k0.1",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 80,
+      "b_only_errors": 18,
+      "p_exact": 1.6606697571045604e-10
+    },
+    {
+      "condition": "coupling_k0.1",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 8,
+      "b_only_errors": 75,
+      "p_exact": 9.099722954884666e-15
+    },
+    {
+      "condition": "coupling_k0.1",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 5,
+      "b_only_errors": 90,
+      "p_exact": 3.093195048615164e-21
+    },
+    {
+      "condition": "coupling_k0.2",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 5,
+      "b_only_errors": 24,
+      "p_exact": 0.0005461126565933228
+    },
+    {
+      "condition": "coupling_k0.2",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 84,
+      "b_only_errors": 18,
+      "p_exact": 2.2569999817319074e-11
+    },
+    {
+      "condition": "coupling_k0.2",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 7,
+      "b_only_errors": 73,
+      "p_exact": 5.79510097338583e-15
+    },
+    {
+      "condition": "coupling_k0.2",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 5,
+      "b_only_errors": 90,
+      "p_exact": 3.093195048615164e-21
+    },
+    {
+      "condition": "geo_near",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 4,
+      "b_only_errors": 13,
+      "p_exact": 0.049041748046875
+    },
+    {
+      "condition": "geo_near",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 57,
+      "b_only_errors": 10,
+      "p_exact": 4.042104433067336e-09
+    },
+    {
+      "condition": "geo_near",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 2,
+      "b_only_errors": 65,
+      "p_exact": 3.088620938868081e-17
+    },
+    {
+      "condition": "geo_near",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 72,
+      "p_exact": 4.235164736271502e-22
+    },
+    {
+      "condition": "geo_far",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 5,
+      "b_only_errors": 12,
+      "p_exact": 0.143463134765625
+    },
+    {
+      "condition": "geo_far",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 77,
+      "b_only_errors": 10,
+      "p_exact": 5.91755837353286e-14
+    },
+    {
+      "condition": "geo_far",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 6,
+      "b_only_errors": 153,
+      "p_exact": 5.8076051915351e-38
+    },
+    {
+      "condition": "geo_far",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 3,
+      "b_only_errors": 157,
+      "p_exact": 9.343828054096186e-43
+    },
+    {
+      "condition": "geo_normal",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 0,
+      "b_only_errors": 0,
+      "p_exact": 1.0
+    },
+    {
+      "condition": "geo_normal",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 8,
+      "b_only_errors": 0,
+      "p_exact": 0.0078125
+    },
+    {
+      "condition": "geo_normal",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 9,
+      "p_exact": 0.00390625
+    },
+    {
+      "condition": "geo_normal",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 9,
+      "p_exact": 0.00390625
+    },
+    {
+      "condition": "geo_direct10dB",
+      "a": "lut_temporal+pilot",
+      "b": "pilot_interp",
+      "a_only_errors": 0,
+      "b_only_errors": 0,
+      "p_exact": 1.0
+    },
+    {
+      "condition": "geo_direct10dB",
+      "a": "lut_temporal",
+      "b": "pilot_interp",
+      "a_only_errors": 4,
+      "b_only_errors": 0,
+      "p_exact": 0.125
+    },
+    {
+      "condition": "geo_direct10dB",
+      "a": "pilot_interp",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 2,
+      "p_exact": 0.5
+    },
+    {
+      "condition": "geo_direct10dB",
+      "a": "lut_temporal+pilot",
+      "b": "kalman_q0.01",
+      "a_only_errors": 0,
+      "b_only_errors": 2,
+      "p_exact": 0.5
+    }
+  ]
+}
